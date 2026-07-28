@@ -1,0 +1,32 @@
+==============================================================================================================
+Selection follow-up A: Observable characteristics of each cell
+==============================================================================================================
+Compare the LEAKED private-private cell against the broader private-target population
+(rightmost column) to assess whether the leaked cell is representative on observables.
+
+                                    Pub tgt × Pub acq       Pub tgt × Priv acq       Priv tgt × Pub acqPriv tgt × Priv acq (LEAKED)      All private targets
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+  N                                             4,076                    1,929                    6,069                    1,849                    7,918
+  arb_rate                                      2.40%                    2.59%                   12.72%                   14.49%                   13.13%
+  deal_size_median_M                            698.3                    470.4                    231.5                    182.6                    223.0
+  deal_size_mean_M                            2,995.2                  1,672.0                    727.7                    631.7                    705.7
+  pct_size_known                                87.7%                    87.8%                    87.0%                    84.7%                    86.5%
+  pct_foreign_target                            5.18%                    6.58%                   11.58%                   11.74%                   11.62%
+  pct_us_target                                87.49%                   88.96%                   79.01%                   77.01%                   78.54%
+  pct_country_known                             97.8%                    97.7%                    95.8%                    95.1%                    95.6%
+  pct_ip_intensive_industry                    38.44%                   40.38%                   40.45%                   29.15%                   37.81%
+  pct_target_pe                                 4.22%                    6.71%                   28.30%                   10.88%                   24.09%
+  pct_acquirer_pe                               1.03%                   51.02%                    0.64%                   22.89%                    5.73%
+  pct_de_law                                   64.28%                   69.26%                   55.03%                   49.97%                   53.85%
+  pct_ny_law                                    8.83%                   12.65%                   16.77%                   19.31%                   17.37%
+  pct_ca_law                                    1.40%                    1.30%                    2.93%                    1.68%                    2.64%
+  pct_de_forum                                 58.88%                   65.94%                   46.80%                   42.89%                   45.88%
+  pct_ny_forum                                  7.75%                   10.58%                   15.60%                   18.60%                   16.30%
+  pct_ca_forum                                  1.30%                    0.93%                    3.08%                    1.57%                    2.73%
+  pct_cash_consideration                       38.91%                   79.42%                   40.80%                   65.93%                   46.67%
+  pct_stock_consideration                      23.21%                    4.72%                   19.74%                    6.17%                   16.57%
+  pct_mixed_consideration                      37.83%                   15.66%                   39.41%                   27.74%                   36.69%
+  pct_counsel_known                             86.9%                    81.9%                    68.2%                    52.9%                    64.7%
+  year_median                                    2014                     2019                     2020                     2022                     2021
+  year_mean                                    2013.2                   2016.4                   2016.8                   2019.5                   2017.4
+  pct_year_le_2017                              65.9%                    46.1%                    43.3%                    24.8%                    39.0%

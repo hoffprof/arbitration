@@ -1,0 +1,35 @@
+==========================================================================================
+Logit robustness check: Spec (7) of Table 6 — LPM vs Logit AME
+==========================================================================================
+N (analysis sample) = 11,186
+LPM R²              = 0.1672
+Logit pseudo-R²     = 0.2635
+Logit log-likelihood = -2,282.30
+
+  Variable                                 LPM coef     Logit AME     Δ (AME-LPM)
+-------------------------------------------------------------------------------
+  log(deal size + 1) [in $M]               0.099pp         0.081pp          -0.019pp
+  Target is public                        -8.375pp***     -9.766pp***       -1.391pp
+  Acquirer is public                       0.017pp        -0.209pp          -0.226pp
+  Target is foreign (non US/UK/CA)        23.775pp***     10.574pp***      -13.201pp
+  Target in IP-intensive industry          1.478pp***      1.098pp**        -0.380pp
+  PE-owned target                         -2.374pp***     -1.617pp***       +0.758pp
+  Delaware law                            12.636pp***      6.711pp***       -5.925pp
+  New York law                            11.027pp***      5.188pp***       -5.839pp
+  California law                          16.754pp***      8.434pp***       -8.320pp
+  Delaware forum                         -22.374pp***    -17.339pp***       +5.035pp
+  New York forum                         -16.535pp***     -8.530pp***       +8.005pp
+  California forum                       -15.927pp***     -7.663pp***       +8.264pp
+  Stock-only consideration                -2.076pp*       -0.860pp          +1.216pp
+  Mixed (cash + stock) consideration      -1.885pp***     -1.348pp***       +0.537pp
+
+Fitted-value diagnostic (does LPM produce out-of-range predictions?):
+  LPM fitted range: [-0.194, 0.591]
+  Fitted < 0:  3,015 obs   (26.95%)
+  Fitted > 1:  0 obs   (0.00%)
+  LPM is well-behaved (most fitted values in plausible range) if these counts are small.
+
+Interpretation:
+  - Logit AME and LPM coefficient should agree closely if the LPM is not
+    being distorted by the linearity assumption. We treat differences
+    smaller than 2pp (or smaller than one LPM standard error) as immaterial.

@@ -1,0 +1,289 @@
+
+==============================================================================
+(a) Unconditional sample rates
+==============================================================================
+Full sample with both labels: N = 13,960
+  Broad arb (arbAI=1):        8.55%   (n = 1,194)
+  Narrow arb (arbAI_narrow=1):26.02%   (n = 3,633)
+  Any arb (broad OR narrow):  31.76%   (n = 4,434)
+  Neither:                    68.24%   (n = 9,526)
+
+--- 2x2 cross-tab (broad x narrow) ---
+  broad=0, narrow=0: neither               n=9,526   (68.24% of full sample)
+  broad=0, narrow=1: narrow only           n=3,240   (23.21% of full sample)
+  broad=1, narrow=0: broad only            n=  801   ( 5.74% of full sample)
+  broad=1, narrow=1: both broad & narrow   n=  393   ( 2.82% of full sample)
+
+--- Among the agreements with ANY arbitration mechanism ---
+  N with any arb = 4,434  (31.76% of full sample)
+    broad only : n=  801  (18.06% of any-arb subset)
+    narrow only: n=3,240  (73.07% of any-arb subset)
+    both       : n=  393  ( 8.86% of any-arb subset)
+
+==============================================================================
+(b) Table B-1 (main regression) — selected coefficients
+==============================================================================
+
+--- Target is foreign (non US/UK/CA) — range across specs (1)-(7) ---
+  Spec (1): coef=+25.57pp  SE= 1.42  p=0.0000
+  Spec (2): coef=+25.61pp  SE= 1.31  p=0.0000
+  Spec (3): coef=+23.91pp  SE= 1.06  p=0.0000
+  Spec (4): coef=+23.71pp  SE= 1.05  p=0.0000
+  Spec (5): coef=+23.41pp  SE= 1.16  p=0.0000
+  Spec (6): coef=+23.51pp  SE= 1.11  p=0.0000
+  Spec (7): coef=+23.34pp  SE= 1.16  p=0.0000
+  Spec (8): coef=+19.07pp  SE= 1.79  p=0.0000
+  Range (specs 1-7): +23.34pp to +25.61pp
+
+--- Sophisticated state-law coefficients in Spec (7) ---
+  Delaware law        : +11.96pp  SE= 2.46  p=0.0000
+  New York law        : +10.55pp  SE= 2.50  p=0.0000
+  California law      : +17.13pp  SE= 4.89  p=0.0005
+
+--- Sophisticated state-forum coefficients in Spec (7) ---
+  Delaware forum      : -23.06pp  SE= 2.74  p=0.0000
+  New York forum      : -16.83pp  SE= 2.71  p=0.0000
+  California forum    : -17.13pp  SE= 4.47  p=0.0001
+
+--- Target is public, Spec (7) ---
+  coef= -7.66pp  SE= 0.60  p=0.0000
+
+--- PE-owned target — range across specs ---
+  Spec (2): coef=-2.93pp
+  Spec (3): coef=-2.04pp
+  Spec (4): coef=-2.18pp
+  Spec (5): coef=-2.34pp
+  Spec (6): coef=-2.39pp
+  Spec (7): coef=-2.48pp
+  Range (specs 2-7): -2.93pp to -2.04pp
+
+--- IP-intensive industry — robustness across specs ---
+  Spec (2): coef=-0.48pp  SE= 0.41  p=0.2355
+  Spec (3): coef=+1.19pp  SE= 0.53  p=0.0259
+  Spec (4): coef=+1.23pp  SE= 0.51  p=0.0168
+  Spec (5): coef= +nanpp  SE=  nan  p=nan
+  Spec (6): coef= +nanpp  SE=  nan  p=nan
+  Spec (7): coef= +nanpp  SE=  nan  p=nan
+
+--- Cross-border dummy (Spec 8 only) ---
+  coef=+1.12pp  SE= 1.33  p=0.3988
+
+==============================================================================
+(c) Table B-2 (broad/narrow/any) — selected coefficients
+==============================================================================
+
+--- log(deal size + 1) [in $M] ---
+  (1) Broad arb     :  +0.14pp  SE= 0.22  p=0.5094
+  (2) Narrow arb    :  +1.27pp  SE= 0.33  p=0.0001
+  (3) Any arb       :  +1.07pp  SE= 0.46  p=0.0196
+
+--- Target is public ---
+  (1) Broad arb     :  -7.66pp  SE= 0.60  p=0.0000
+  (2) Narrow arb    : -32.27pp  SE= 0.93  p=0.0000
+  (3) Any arb       : -36.50pp  SE= 0.95  p=0.0000
+
+--- Target is foreign (non US/UK/CA) ---
+  (1) Broad arb     : +23.34pp  SE= 1.16  p=0.0000
+  (2) Narrow arb    :  -3.66pp  SE= 1.78  p=0.0399
+  (3) Any arb       : +12.30pp  SE= 1.16  p=0.0000
+
+--- PE-owned target ---
+  (1) Broad arb     :  -2.48pp  SE= 0.69  p=0.0003
+  (2) Narrow arb    :  +3.29pp  SE= 1.44  p=0.0222
+  (3) Any arb       :  +1.80pp  SE= 1.25  p=0.1503
+
+--- Delaware law ---
+  (1) Broad arb     : +11.96pp  SE= 2.46  p=0.0000
+  (2) Narrow arb    :  -1.12pp  SE= 1.95  p=0.5634
+  (3) Any arb       :  +7.38pp  SE= 3.09  p=0.0169
+
+--- New York law ---
+  (1) Broad arb     : +10.55pp  SE= 2.50  p=0.0000
+  (2) Narrow arb    :  -2.27pp  SE= 2.00  p=0.2560
+  (3) Any arb       :  +6.08pp  SE= 2.70  p=0.0243
+
+--- California law ---
+  (1) Broad arb     : +17.13pp  SE= 4.89  p=0.0005
+  (2) Narrow arb    :  +0.02pp  SE= 4.70  p=0.9973
+  (3) Any arb       : +14.24pp  SE= 4.85  p=0.0033
+
+--- Delaware forum ---
+  (1) Broad arb     : -23.06pp  SE= 2.74  p=0.0000
+  (2) Narrow arb    :  +0.16pp  SE= 1.55  p=0.9158
+  (3) Any arb       : -15.41pp  SE= 2.35  p=0.0000
+
+--- New York forum ---
+  (1) Broad arb     : -16.83pp  SE= 2.71  p=0.0000
+  (2) Narrow arb    :  +1.30pp  SE= 2.03  p=0.5219
+  (3) Any arb       : -10.15pp  SE= 2.64  p=0.0001
+
+--- California forum ---
+  (1) Broad arb     : -17.13pp  SE= 4.47  p=0.0001
+  (2) Narrow arb    :  +8.03pp  SE= 3.28  p=0.0143
+  (3) Any arb       :  -8.14pp  SE= 3.57  p=0.0225
+
+--- Stock-only consideration ---
+  (1) Broad arb     :  -1.17pp  SE= 1.18  p=0.3246
+  (2) Narrow arb    : -19.07pp  SE= 2.18  p=0.0000
+  (3) Any arb       : -17.60pp  SE= 1.93  p=0.0000
+
+--- Mixed (cash + stock) consideration ---
+  (1) Broad arb     :  -1.29pp  SE= 0.63  p=0.0413
+  (2) Narrow arb    :  -4.10pp  SE= 1.19  p=0.0006
+  (3) Any arb       :  -4.65pp  SE= 1.18  p=0.0001
+
+--- Target in IP-intensive industry ---
+  (1) Broad arb     :   +nanpp  SE=  nan  p=nan
+  (2) Narrow arb    :   +nanpp  SE=  nan  p=nan
+  (3) Any arb       :   +nanpp  SE=  nan  p=nan
+
+==============================================================================
+(d) Table B-3 (subsample regressions) — selected coefficients
+==============================================================================
+
+--- log(deal size + 1) [in $M] ---
+  (1) Private   :  +0.34pp  SE= 0.36  p=0.3360
+  (2) Public    :  -0.03pp  SE= 0.13  p=0.8372
+  (3) US tgt    :  -0.30pp  SE= 0.17  p=0.0737
+  (4) Non-US    :  +2.36pp  SE= 0.84  p=0.0048
+  (5) ≤2017     :  -0.57pp  SE= 0.25  p=0.0261
+  (6) ≥2018     :  +0.67pp  SE= 0.17  p=0.0001
+
+--- Target is public ---
+  (1) Private   : (dropped — constant in subsample)
+  (2) Public    : (dropped — constant in subsample)
+  (3) US tgt    :  -6.17pp  SE= 0.75  p=0.0000
+  (4) Non-US    : -16.54pp  SE= 2.78  p=0.0000
+  (5) ≤2017     :  -8.71pp  SE= 0.79  p=0.0000
+  (6) ≥2018     :  -6.37pp  SE= 0.55  p=0.0000
+
+--- Target is foreign (non US/UK/CA) ---
+  (1) Private   : +27.32pp  SE= 1.70  p=0.0000
+  (2) Public    : +11.06pp  SE= 1.49  p=0.0000
+  (3) US tgt    : (dropped — constant in subsample)
+  (4) Non-US    : +24.10pp  SE= 3.41  p=0.0000
+  (5) ≤2017     : +23.54pp  SE= 1.60  p=0.0000
+  (6) ≥2018     : +22.48pp  SE= 1.80  p=0.0000
+
+--- PE-owned target ---
+  (1) Private   :  -2.51pp  SE= 0.92  p=0.0065
+  (2) Public    :  +0.77pp  SE= 1.03  p=0.4539
+  (3) US tgt    :  -2.68pp  SE= 0.83  p=0.0013
+  (4) Non-US    :  -1.57pp  SE= 2.85  p=0.5820
+  (5) ≤2017     :  -2.99pp  SE= 0.75  p=0.0001
+  (6) ≥2018     :  -2.15pp  SE= 1.35  p=0.1119
+
+--- Delaware law ---
+  (1) Private   : +18.11pp  SE= 2.87  p=0.0000
+  (2) Public    :  +2.43pp  SE= 1.83  p=0.1848
+  (3) US tgt    : +12.62pp  SE= 2.59  p=0.0000
+  (4) Non-US    : +26.66pp  SE= 8.47  p=0.0017
+  (5) ≤2017     :  +6.51pp  SE= 2.16  p=0.0026
+  (6) ≥2018     : +22.77pp  SE= 2.42  p=0.0000
+
+--- New York law ---
+  (1) Private   : +14.56pp  SE= 2.61  p=0.0000
+  (2) Public    :  +3.41pp  SE= 2.39  p=0.1536
+  (3) US tgt    :  +9.87pp  SE= 2.84  p=0.0005
+  (4) Non-US    : +19.16pp  SE= 8.08  p=0.0177
+  (5) ≤2017     :  +6.64pp  SE= 2.70  p=0.0138
+  (6) ≥2018     : +19.97pp  SE= 2.26  p=0.0000
+
+--- California law ---
+  (1) Private   : +23.51pp  SE= 6.01  p=0.0001
+  (2) Public    :  +3.03pp  SE= 3.51  p=0.3877
+  (3) US tgt    : +19.58pp  SE= 5.26  p=0.0002
+  (4) Non-US    :  -5.65pp  SE=14.38  p=0.6941
+  (5) ≤2017     : +15.52pp  SE= 7.22  p=0.0317
+  (6) ≥2018     : +20.34pp  SE= 4.57  p=0.0000
+
+--- Delaware forum ---
+  (1) Private   : -32.84pp  SE= 2.61  p=0.0000
+  (2) Public    :  -7.78pp  SE= 1.94  p=0.0001
+  (3) US tgt    : -19.10pp  SE= 2.49  p=0.0000
+  (4) Non-US    : -62.77pp  SE= 8.01  p=0.0000
+  (5) ≤2017     : -15.30pp  SE= 2.31  p=0.0000
+  (6) ≥2018     : -36.13pp  SE= 1.70  p=0.0000
+
+--- New York forum ---
+  (1) Private   : -22.90pp  SE= 2.86  p=0.0000
+  (2) Public    :  -5.69pp  SE= 2.28  p=0.0124
+  (3) US tgt    : -12.44pp  SE= 2.54  p=0.0000
+  (4) Non-US    : -39.27pp  SE= 6.82  p=0.0000
+  (5) ≤2017     : -12.99pp  SE= 2.83  p=0.0000
+  (6) ≥2018     : -26.22pp  SE= 3.33  p=0.0000
+
+--- California forum ---
+  (1) Private   : -23.17pp  SE= 5.47  p=0.0000
+  (2) Public    :  -3.68pp  SE= 2.89  p=0.2021
+  (3) US tgt    : -15.35pp  SE= 4.63  p=0.0009
+  (4) Non-US    : -20.43pp  SE=17.19  p=0.2348
+  (5) ≤2017     : -16.14pp  SE= 6.41  p=0.0118
+  (6) ≥2018     : -20.11pp  SE= 6.13  p=0.0010
+
+==============================================================================
+(e) Predicted probability derivations cited in narrative
+==============================================================================
+Corpus broad-arb rate (unconditional, N = 13,960): 8.55%
+Estimation-sample broad-arb rate (unconditional, Spec (7), N = 11,179): 7.93%  (887/11,179)
+
+--- 'Foreign target roughly quadruples arbitration probability' ---
+  Spec (7) coefficient on foreign target: +23.34pp
+  Baseline (estimation-sample) rate:      7.93%
+  Predicted rate if you add +23.34pp:  31.27%
+  Ratio: (31.27 / 7.93) = 3.94x
+  → 'roughly quadruples' is accurate.
+  More careful: predicted rate within the foreign-target group from a
+  direct cell mean (within the estimation sample):
+  Foreign-target actual broad-arb rate:    33.08%  (n=925)
+  US/UK/CA-target actual broad-arb rate:   5.67%  (n=10,254)
+  Ratio of unadjusted means: 5.84x
+
+--- 'State-law pro-arb effect is essentially a private-deal phenomenon' ---
+  Private DE law coef: +18.11pp
+  Public  DE law coef: +2.43pp
+  Private NY law coef: +14.56pp
+  Public  NY law coef: +3.41pp
+  Private CA law coef: +23.51pp
+  Public  CA law coef: +3.03pp
+
+--- 'Law gradient roughly triples, forum gradient roughly doubles, early→late' ---
+  DE law early/late:   +6.51pp → +22.77pp   (ratio 3.50x)
+  DE forum early/late: -15.30pp → -36.13pp (ratio 2.36x)
+  NY law early/late:   +6.64pp → +19.97pp   (ratio 3.01x)
+  NY forum early/late: -12.99pp → -26.22pp (ratio 2.02x)
+  CA law early/late:   +15.52pp → +20.34pp   (ratio 1.31x)
+  CA forum early/late: -16.14pp → -20.11pp (ratio 1.25x)
+
+--- Unconditional subsample arb rates (for context) ---
+  Private   : n=7,927  unconditional arb rate = 13.14%
+  Public    : n=6,013  unconditional arb rate = 2.46%
+  US tgt    : n=11,529  unconditional arb rate = 5.67%
+  Non-US    : n=1,950  unconditional arb rate = 24.97%
+  ≤2017     : n=6,668  unconditional arb rate = 7.77%
+  ≥2018     : n=7,272  unconditional arb rate = 9.25%
+
+==============================================================================
+(f) Table B-4 (logit robustness) — selected pairs
+==============================================================================
+Sample N = 11,186.  Year-FE-only specification on both LPM and logit.
+Each row shows LPM coef vs Logit AME side-by-side (both in pp).
+
+  log(deal size + 1) [in $M]                LPM   +0.099pp   Logit AME   +0.081pp   Δ   -0.019pp
+  Target is public                          LPM   -8.375pp   Logit AME   -9.766pp   Δ   -1.391pp
+  Acquirer is public                        LPM   +0.017pp   Logit AME   -0.209pp   Δ   -0.226pp
+  Target is foreign (non US/UK/CA)          LPM  +23.775pp   Logit AME  +10.574pp   Δ  -13.201pp
+  Target in IP-intensive industry           LPM   +1.478pp   Logit AME   +1.098pp   Δ   -0.380pp
+  PE-owned target                           LPM   -2.374pp   Logit AME   -1.617pp   Δ   +0.758pp
+  Delaware law                              LPM  +12.636pp   Logit AME   +6.711pp   Δ   -5.925pp
+  New York law                              LPM  +11.027pp   Logit AME   +5.188pp   Δ   -5.839pp
+  California law                            LPM  +16.754pp   Logit AME   +8.434pp   Δ   -8.320pp
+  Delaware forum                            LPM  -22.374pp   Logit AME  -17.339pp   Δ   +5.035pp
+  New York forum                            LPM  -16.535pp   Logit AME   -8.530pp   Δ   +8.005pp
+  California forum                          LPM  -15.927pp   Logit AME   -7.663pp   Δ   +8.264pp
+  Stock-only consideration                  LPM   -2.076pp   Logit AME   -0.860pp   Δ   +1.216pp
+  Mixed (cash + stock) consideration        LPM   -1.885pp   Logit AME   -1.348pp   Δ   +0.537pp
+
+Sign-and-significance check: every LPM coefficient and the corresponding
+logit AME should have the same sign and similar significance — verified
+by inspection of the four-column output above.

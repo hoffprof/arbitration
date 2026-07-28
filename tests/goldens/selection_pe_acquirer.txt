@@ -1,0 +1,48 @@
+==============================================================================
+Selection follow-up B: arb rates by acquirer_pe
+==============================================================================
+Sample with arbAI + acquirer_pe + target_type non-null: N = 13,859
+  acquirer_pe = 1: n = 1,472  (10.6% of sample)
+  acquirer_pe = 0: n = 12,387
+
+Arb rates by PE-acquirer status (overall and by target type):
+  Group                                          n   arb_n      rate                95% CI
+------------------------------------------------------------------------------
+  All                                       13,859   1,180     8.51%      [ 8.06%,  8.99%]
+    PE acquirer (acquirer_pe = 1)            1,472      52     3.53%      [ 2.70%,  4.60%]
+    Non-PE acquirer (acquirer_pe = 0)       12,387   1,128     9.11%      [ 8.61%,  9.63%]
+  Public target                              5,990     148     2.47%      [ 2.11%,  2.90%]
+    Public tgt × PE acq                      1,020      16     1.57%      [ 0.97%,  2.53%]
+    Public tgt × Non-PE acq                  4,970     132     2.66%      [ 2.24%,  3.14%]
+  Private target                             7,869   1,032    13.11%      [12.39%, 13.88%]
+    Private tgt × PE acq                       452      36     7.96%      [ 5.81%, 10.83%]
+    Private tgt × Non-PE acq                 7,417     996    13.43%      [12.67%, 14.22%]
+
+Arb rates by PE-acquirer status × target country (US vs non-US):
+  Group                                          n   arb_n      rate                95% CI
+------------------------------------------------------------------------------
+  US target × PE acq                         1,305      27     2.07%      [ 1.43%,  2.99%]
+  US target × Non-PE acq                    10,146     619     6.10%      [ 5.65%,  6.58%]
+  Non-US target × PE acq                       110      24    21.82%      [15.12%, 30.42%]
+  Non-US target × Non-PE acq                 1,820     457    25.11%      [23.17%, 27.15%]
+
+==============================================================================
+Regression: add acquirer_pe to Spec (7) of Table 6
+==============================================================================
+N = 11,132
+R² = 0.187
+
+Selected coefficients (full Spec 7 + acquirer_is_pe):
+  Acquirer is PE-owned          -1.5369pp      (SE 1.1062)  p = 0.1647
+  Target is PE-owned            -2.5144pp***   (SE 0.6909)  p = 0.0003
+  Target is public              -7.5579pp***   (SE 0.6045)  p = 0.0000
+  Target is foreign            +23.4659pp***   (SE 1.1792)  p = 0.0000
+  log(deal size + 1) [$M]       +0.1350pp      (SE 0.2117)  p = 0.5235
+  Delaware law                 +11.9903pp***   (SE 2.4547)  p = 0.0000
+  Delaware forum               -23.0535pp***   (SE 2.7500)  p = 0.0000
+
+Note: acquirer_is_pe and acquirer_is_public are not orthogonal —
+most acquirer_pe = 1 deals also have acquirer_type = private. Coefficient
+on acquirer_is_pe should be interpreted as PE-acquirer effect *holding
+acquirer_is_public constant*, i.e., comparing two private-acquirer deals,
+one PE and one non-PE.

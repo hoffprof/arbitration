@@ -1,0 +1,14 @@
+Table 1: Sample Descriptive Statistics
+==============================================================================
+  Number of Deals                                                                     13,962
+  Average Deal Size (M) (sd)                                                1,515 (sd 4,888)
+  Median Deal Size (M)                                                                   325
+  Total Whole Deal Arbitration (% of n=13,960 coded)                            1,194 (8.6%)
+  Narrow Carve-Out Arbitration (% of n=13,960 coded)                           3,633 (26.0%)
+  Non-US Targets (% of known-country deals)                                    1,950 (14.5%)
+  US/Canadian/UK Targets (% of known-country deals)                           12,216 (90.6%)
+  Cross-Border Target (% of deals with both countries known; n=5,988)          1,463 (24.4%)
+  Delaware Law Choice (% of those choosing law)                                8,238 (59.4%)
+  Delaware Forum Choice (% of those choosing forum)                            7,322 (59.4%)
+  PE-Owned Target (% of deals with PE status known; n=13,444)                  2,095 (15.6%)
+  Public Targets (% of deals with target type known; n=13,942)                 6,013 (43.1%)

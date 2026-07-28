@@ -1,0 +1,101 @@
+target_industry,n,arb_count,arb_rate,label,is_ip_intensive
+325,1281,125,0.0975800156128025,Chemical Mfg (incl. Pharma),True
+522,1111,24,0.021602160216021602,Credit Intermediation (Banks),False
+541,980,90,0.09183673469387756,"Professional, Scientific, Technical Services",True
+511,890,71,0.07977528089887641,Publishing (incl. Software),True
+334,832,87,0.1045673076923077,Computer & Electronic Mfg,True
+211,583,67,0.11492281303602059,Oil & Gas Extraction,False
+339,495,37,0.07474747474747474,Misc Mfg (incl. Medical Devices),True
+531,411,12,0.029197080291970802,Real Estate,False
+524,385,26,0.06753246753246753,Insurance Carriers,False
+523,357,21,0.058823529411764705,Securities & Commodity Contracts,False
+221,356,24,0.06741573033707865,Utilities,False
+333,329,37,0.11246200607902736,Machinery Manufacturing,False
+336,328,32,0.0975609756097561,Transportation Equipment Mfg,False
+517,326,31,0.0950920245398773,Telecommunications,True
+621,277,19,0.06859205776173286,Ambulatory Health Care,True
+518,269,20,0.07434944237918216,Data Processing & Hosting,True
+311,246,29,0.11788617886178862,Food Manufacturing,False
+486,233,14,0.060085836909871244,Pipeline Transportation,False
+212,206,12,0.05825242718446602,Mining (excl. Oil & Gas),False
+423,191,15,0.07853403141361257,Wholesale Trade (Durable),False
+561,180,21,0.11666666666666667,Administrative & Support Services,False
+713,167,7,0.041916167664670656,"Amusement, Gambling, Recreation",False
+335,163,21,0.12883435582822086,Electrical Equipment Mfg,False
+721,143,11,0.07692307692307693,Accommodation,False
+213,142,12,0.08450704225352113,(unknown),False
+424,130,19,0.14615384615384616,Wholesale Trade (Nondurable),False
+332,130,17,0.13076923076923078,Fabricated Metal Mfg,False
+519,126,18,0.14285714285714285,Other Information Services,False
+722,122,8,0.06557377049180328,Food Services & Drinking Places,False
+454,114,8,0.07017543859649122,Nonstore Retailers,False
+326,107,15,0.14018691588785046,Plastics & Rubber Mfg,False
+515,104,3,0.028846153846153848,Broadcasting,False
+322,92,12,0.13043478260869565,Paper Manufacturing,False
+532,92,5,0.05434782608695652,Rental & Leasing Services,False
+512,81,11,0.13580246913580246,Motion Picture & Sound Recording,False
+312,76,8,0.10526315789473684,Beverage & Tobacco Mfg,False
+331,68,6,0.08823529411764706,Primary Metal Mfg,False
+448,68,5,0.07352941176470588,Clothing Stores,False
+562,68,3,0.04411764705882353,Waste Management & Remediation,False
+622,68,5,0.07352941176470588,Hospitals,False
+488,65,9,0.13846153846153847,Support Activities for Transportation,False
+453,65,14,0.2153846153846154,Misc Retailers,False
+238,62,9,0.14516129032258066,Specialty Trade Contractors,False
+611,62,9,0.14516129032258066,Educational Services,False
+324,61,13,0.21311475409836064,Petroleum & Coal Mfg,False
+623,58,5,0.08620689655172414,Nursing & Residential Care,False
+327,54,6,0.1111111111111111,Nonmetallic Mineral Mfg,False
+315,51,11,0.21568627450980393,Apparel Manufacturing,False
+483,50,6,0.12,Water Transportation,False
+237,46,6,0.13043478260869565,Heavy & Civil Engineering Construction,False
+441,45,11,0.24444444444444444,Motor Vehicle Dealers,False
+236,45,2,0.044444444444444446,Construction of Buildings,False
+481,45,0,0.0,Air Transportation,False
+111,43,5,0.11627906976744186,(unknown),False
+446,39,3,0.07692307692307693,Health & Personal Care Stores,False
+484,37,2,0.05405405405405406,Truck Transportation,False
+551,37,2,0.05405405405405406,Management of Companies & Enterprises,False
+321,36,3,0.08333333333333333,Wood Product Mfg,False
+337,36,2,0.05555555555555555,Furniture Manufacturing,False
+812,36,4,0.1111111111111111,Personal & Laundry Services,False
+525,36,0,0.0,"Funds, Trusts, Financial Vehicles",False
+323,33,1,0.030303030303030304,Printing & Related Services,False
+447,32,2,0.0625,Gasoline Stations,False
+493,28,1,0.03571428571428571,Warehousing & Storage,False
+711,28,6,0.21428571428571427,Performing Arts & Spectator Sports,False
+445,26,3,0.11538461538461539,Food & Beverage Stores,False
+451,25,1,0.04,Sporting Goods Stores,False
+452,25,0,0.0,General Merchandise Stores,False
+316,21,1,0.047619047619047616,(unknown),False
+442,21,0,0.0,Furniture & Home Furnishings Stores,False
+811,20,1,0.05,Repair & Maintenance,False
+313,16,2,0.125,(unknown),False
+485,16,2,0.125,Transit Ground Passenger Transportation,False
+482,15,2,0.13333333333333333,Rail Transportation,False
+492,14,3,0.21428571428571427,Couriers & Messengers,False
+624,10,2,0.2,Social Assistance,False
+113,9,0,0.0,(unknown),False
+112,9,1,0.1111111111111111,(unknown),False
+443,8,1,0.125,Electronics & Appliance Stores,False
+52,7,1,0.14285714285714285,(unknown),False
+533,6,2,0.3333333333333333,Lessors of Nonfinancial Intangibles,False
+513,6,1,0.16666666666666666,(unknown),False
+314,5,0,0.0,(unknown),False
+459,5,1,0.2,(unknown),False
+922,4,0,0.0,(unknown),False
+444,4,0,0.0,Building Material Stores,False
+62,4,0,0.0,(unknown),False
+487,3,1,0.3333333333333333,(unknown),False
+516,2,0,0.0,(unknown),False
+42,2,0,0.0,(unknown),False
+115,2,0,0.0,(unknown),False
+114,1,0,0.0,(unknown),False
+679,1,0,0.0,(unknown),False
+56,1,0,0.0,(unknown),False
+54,1,0,0.0,(unknown),False
+53,1,0,0.0,(unknown),False
+51,1,0,0.0,(unknown),False
+44,1,0,0.0,(unknown),False
+813,1,0,0.0,"Religious, Civic, Professional Orgs",False
+23,1,0,0.0,(unknown),False

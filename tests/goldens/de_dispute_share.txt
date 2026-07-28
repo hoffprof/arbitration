@@ -1,0 +1,93 @@
+==========================================================================================
+Delaware's share of M&A dispute resolution (court + arbitration combined)
+==========================================================================================
+Sample (venue known): N = 12,799
+  Of which: US targets:                10,498
+            DE-law:                    7,879
+            arb=1 + seat known:        1,150
+            arb=0 + forum known:       11,649
+
+Year-by-year DE / NY / London primary-venue share — US-target subsample:
+  Year       n    DE %    NY %  London %
+------------------------------------------
+  2000     157  35.67%  20.38%     0.00%
+  2001     176  39.77%  24.43%     0.00%
+  2002     126  46.83%  21.43%     0.00%
+  2003     173  40.46%  26.59%     0.00%
+  2004     231  41.99%  25.11%     0.00%
+  2005     320  46.56%  27.81%     0.00%
+  2006     363  55.10%  21.21%     0.00%
+  2007     429  49.18%  24.24%     0.47%
+  2008     218  55.50%  23.85%     0.00%
+  2009     167  67.66%  13.17%     0.00%  <- DCAP
+  2010     293  66.89%  18.77%     0.68%
+  2011     290  62.41%  16.21%     0.34%
+  2012     301  60.13%  16.61%     0.00%  <- D.Del. (Aug)
+  2013     312  57.69%  14.74%     0.00%  <- 3d Cir. (Oct)
+  2014     382  57.33%  17.02%     0.26%
+  2015     403  65.01%  13.15%     0.00%  <- DRAA
+  2016     367  67.30%  11.17%     0.00%
+  2017     419  62.29%  10.74%     0.00%
+  2018     400  71.25%  10.50%     0.25%
+  2019     351  69.80%  11.11%     0.00%
+  2020     359  75.77%   9.19%     0.00%
+  2021   1,058  62.38%   9.45%     0.00%
+  2022     780  62.56%  11.03%     0.00%
+  2023     762  64.70%  10.24%     0.00%
+  2024     734  68.94%   8.31%     0.00%
+  2025     700  64.71%  10.29%     0.14%
+
+==========================================================================================
+(a) Pre-DCAP linear trend test (2000-2008): was DE losing share?
+==========================================================================================
+  US-target  (N = 2,193): slope = +2.1985pp/year***  SE = 0.4366  p = 0.0000
+            intercept (year=2000) = 36.68%
+  DE-law     (N = 1,187): slope = +1.6070pp/year***  SE = 0.4226  p = 0.0001
+            intercept (year=2000) = 79.79%
+
+==========================================================================================
+(b) Pre/post pooled DE-primary share around each shock (US-target subsample)
+==========================================================================================
+  DCAP enacted (Apr 2009)                  US-target  DE                pre 51.20% (n= 1330)  post 63.84% (n= 1051)  diff +12.64pp  z=+6.26  p=0.000***
+  DCAP enacted (Apr 2009)                  US-target  NY (control)      pre 24.21% (n= 1330)  post 16.56% (n= 1051)  diff -7.65pp  z=-4.66  p=0.000***
+  DCAP enacted (Apr 2009)                  US-target  London (control)  pre  0.15% (n= 1330)  post  0.29% (n= 1051)  diff +0.14pp  z=+0.69  p=0.490
+
+  DCAP enacted (Apr 2009)                  DE-law     DE                pre 90.69% (n=  763)  post 93.89% (n=  737)  diff +3.20pp  z=+2.33  p=0.020**
+  DCAP enacted (Apr 2009)                  DE-law     NY (control)      pre  1.18% (n=  763)  post  2.17% (n=  737)  diff +0.99pp  z=+1.49  p=0.135
+  DCAP enacted (Apr 2009)                  DE-law     London (control)  pre  0.00% (n=  763)  post  0.14% (n=  737)  diff +0.14pp  z=+1.00  p=0.317
+
+  D.Del. struck down DCAP (Aug 2012)       US-target  DE                pre 63.12% (n=  968)  post 60.23% (n= 1398)  diff -2.89pp  z=-1.42  p=0.154
+  D.Del. struck down DCAP (Aug 2012)       US-target  NY (control)      pre 18.18% (n=  968)  post 15.31% (n= 1398)  diff -2.87pp  z=-1.83  p=0.067*
+  D.Del. struck down DCAP (Aug 2012)       US-target  London (control)  pre  0.31% (n=  968)  post  0.07% (n= 1398)  diff -0.24pp  z=-1.24  p=0.215
+
+  D.Del. struck down DCAP (Aug 2012)       DE-law     DE                pre 93.77% (n=  674)  post 91.48% (n=  962)  diff -2.29pp  z=-1.77  p=0.077*
+  D.Del. struck down DCAP (Aug 2012)       DE-law     NY (control)      pre  1.63% (n=  674)  post  2.91% (n=  962)  diff +1.28pp  z=+1.75  p=0.080*
+  D.Del. struck down DCAP (Aug 2012)       DE-law     London (control)  pre  0.15% (n=  674)  post  0.21% (n=  962)  diff +0.06pp  z=+0.29  p=0.775
+
+  Third Circuit affirmed (Oct 2013)        US-target  DE                pre 63.84% (n= 1051)  post 62.02% (n= 1464)  diff -1.82pp  z=-0.93  p=0.350
+  Third Circuit affirmed (Oct 2013)        US-target  NY (control)      pre 16.56% (n= 1051)  post 14.00% (n= 1464)  diff -2.55pp  z=-1.75  p=0.081*
+  Third Circuit affirmed (Oct 2013)        US-target  London (control)  pre  0.29% (n= 1051)  post  0.07% (n= 1464)  diff -0.22pp  z=-1.22  p=0.223
+
+  Third Circuit affirmed (Oct 2013)        DE-law     DE                pre 93.89% (n=  737)  post 91.72% (n= 1039)  diff -2.17pp  z=-1.77  p=0.077*
+  Third Circuit affirmed (Oct 2013)        DE-law     NY (control)      pre  2.17% (n=  737)  post  2.89% (n= 1039)  diff +0.72pp  z=+0.96  p=0.338
+  Third Circuit affirmed (Oct 2013)        DE-law     London (control)  pre  0.14% (n=  737)  post  0.19% (n= 1039)  diff +0.06pp  z=+0.30  p=0.767
+
+  DRAA enacted (May 2015)                  US-target  DE                pre 59.22% (n= 1285)  post 66.39% (n= 1589)  diff +7.17pp  z=+3.96  p=0.000***
+  DRAA enacted (May 2015)                  US-target  NY (control)      pre 16.19% (n= 1285)  post 11.39% (n= 1589)  diff -4.80pp  z=-3.69  p=0.000***
+  DRAA enacted (May 2015)                  US-target  London (control)  pre  0.16% (n= 1285)  post  0.06% (n= 1589)  diff -0.09pp  z=-0.73  p=0.464
+
+  DRAA enacted (May 2015)                  DE-law     DE                pre 91.64% (n=  861)  post 93.15% (n= 1212)  diff +1.51pp  z=+1.27  p=0.203
+  DRAA enacted (May 2015)                  DE-law     NY (control)      pre  3.02% (n=  861)  post  2.06% (n= 1212)  diff -0.96pp  z=-1.34  p=0.179
+  DRAA enacted (May 2015)                  DE-law     London (control)  pre  0.23% (n=  861)  post  0.17% (n= 1212)  diff -0.07pp  z=-0.33  p=0.738
+
+
+==========================================================================================
+(c) DE share decomposition: court forum vs arb seat over time (US-target)
+==========================================================================================
+  Window             n  DE-fora share   arb-rate   DE-seat|arb
+--------------------------------------------------------------
+  2000-2008     2,193         50.32%      7.11%         5.13%
+  2009-2011       750         67.89%      5.73%        23.26%
+  2012-2014       995         61.82%      6.03%         3.33%
+  2015-2018     1,589         68.83%      4.91%        19.23%
+  2019-2025     4,744         69.12%      5.73%         9.56%

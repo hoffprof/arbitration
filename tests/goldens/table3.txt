@@ -1,0 +1,5 @@
+Table 3: Difference in Arbitration Rates by Target Identity
+========================================================================================
+  Non-US Target (versus US Target)                 25.0% (Non-US Target) versus 5.7% (US Target)
+  Non-CL Target (versus CL Target)                 38.4% (Non-CL Target) versus 6.2% (CL Target)
+  Not UK/US/Can Target (versus UK/US/Can Target)   33.4% (Not UK/US/Can Target) versus 5.9% (UK/US/Can Target)

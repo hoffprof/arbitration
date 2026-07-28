@@ -1,0 +1,73 @@
+acquirer,target,target_country,year,pred_arb,arbAI_int,counsel_cat,target_is_foreign,target_is_public,de_law,de_forum,anomaly
+"Legend Capital Co. Ltd.; Apex Technology Co., Ltd.; PAG Asia Capital HK Ltd.; Zhuhai Saine Technology Co. Ltd.; Lexmark International, Inc. /Private Group/","Lexmark International, Inc.",United States,2016.0,0.015657585091829688,1,"Skadden, Arps, Slate, Meagher & Flom LLP",0.0,1.0,1,1,surprise_arb
+"Pamplona Capital Management LLP; CVC Advisers Ltd.; Temasek Capital Pte Ltd.; Alvogen, Inc.; Vatera Healthcare Partners","Assertio Therapeutics, Inc. /Gralise Brand/",United States,2019.0,0.025280348601912105,1,"Gibson, Dunn & Crutcher LLP",0.0,1.0,0,0,surprise_arb
+,,United States,2023.0,0.04700240348312638,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+,,United States,2022.0,0.024747383564592388,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+,,United States,2024.0,0.009102506594176812,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+Corvis Corp.,Focal Communications Corp.,United States,2004.0,0.03777698271237198,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+,,United States,2023.0,0.015755200339966552,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+Entercom Communications Corp.,"CBS Radio, Inc.",United States,2017.0,-0.03264587655881704,1,Latham & Watkins LLP,0.0,0.0,0,1,surprise_arb
+"Skyworks Solutions, Inc.","Advanced Analogic Technologies, Inc.",United States,2011.0,0.040535895551581914,1,__OTHER__,0.0,1.0,1,1,surprise_arb
+"Global Payments, Inc.",Active Network LLC /Communities & Sports Divisions/,United States,2017.0,0.013323615198173221,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+Brascan Corp.,Reliant Energy Inc. /Upstate New York Operations/,United States,2004.0,-0.017273047542299535,1,"Weil, Gotshal & Manges LLP",0.0,1.0,0,0,surprise_arb
+,,United Kingdom,2023.0,-0.02836689339058658,1,__MISSING__,0.0,1.0,1,1,surprise_arb
+"Asbury Automotive Group, Inc.",AutoStar Realty Operating Partnership LP /32 Dealerships/,United States,2008.0,0.04693321757584582,1,__OTHER__,0.0,0.0,0,0,surprise_arb
+"China Oceanwide Holdings Group Co., Ltd.","Genworth Financial, Inc.",United States,2016.0,-0.003680532418880389,1,Sullivan & Cromwell LLP,0.0,1.0,1,1,surprise_arb
+"Mitsubishi Corp.; Lawter, Inc.",Momentive Specialty Chemicals /Ink & Adhesive Resins Busi/,United States,2010.0,0.029587350821420114,1,__OTHER__,0.0,1.0,0,0,surprise_arb
+"Workday, Inc.",Adaptive Insights LLC,United States,2018.0,0.04544896312848579,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+"Etsy, Inc.",Reverb.com LLC,United States,2019.0,0.0326695045446179,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+TravelCenters of America LLC,Hospitality Properties Trust /20 Travel Centers/,United States,2019.0,0.03932435473457959,1,__OTHER__,0.0,1.0,0,0,surprise_arb
+TCW Asset Management Co. LLC; GSC Acquisition Co.,Complete Energy Holdings LLC,United States,2008.0,0.034919867284317826,1,Davis Polk & Wardwell LLP,0.0,0.0,0,0,surprise_arb
+Green Dot Corp.,Santa Barbara Tax Products Group LLC,United States,2014.0,0.016475741589883918,1,"Gibson, Dunn & Crutcher LLP",0.0,0.0,1,1,surprise_arb
+LendingClub Corp.,Springstone Financial LLC,United States,2014.0,-0.005898339878344976,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+"LendingTree, Inc.",QuoteWizard.com LLC,United States,2018.0,0.03961262051402532,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+Hyatt Hotels Corp.,LodgeWorks LP /24 Hotels/,United States,2011.0,0.04624442010755945,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+"Underwriters Laboratories, Inc.","STR Holdings, Inc. /Quality Assurance Business/",United States,2011.0,0.022740912855306994,1,__OTHER__,0.0,1.0,1,1,surprise_arb
+"Pattern Energy Group, Inc.",Pattern Energy Group LP /Logans Gap Wind Project/,United States,2014.0,-0.04312809330085467,1,__MISSING__,0.0,0.0,0,0,surprise_arb
+,,United Kingdom,2023.0,-0.004391094907814877,1,__MISSING__,0.0,1.0,0,0,surprise_arb
+,,United States,2021.0,-0.0003844752847524599,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+,,United States,2025.0,0.004938961509195063,1,__OTHER__,0.0,0.0,0,0,surprise_arb
+,,United States,2021.0,0.0034821427375620294,1,__MISSING__,0.0,1.0,0,0,surprise_arb
+"Williams Scotsman International, Inc.",New Acton Mobile Industries LLC,United States,2017.0,0.026871722974447263,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+,,United States,2022.0,0.04754288013225469,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+,,United States,2022.0,0.012131993972782334,1,__OTHER__,0.0,1.0,1,1,surprise_arb
+,,United States,2024.0,0.019340745765689074,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+,,United States,2021.0,-0.015138515859616421,1,Kirkland & Ellis LLP,0.0,0.0,1,1,surprise_arb
+,,United States,2023.0,0.03196031709383331,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+,,United States,2022.0,0.0003934960591882551,1,__OTHER__,0.0,1.0,1,1,surprise_arb
+,,United States,2022.0,0.038029036019670934,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+,,United States,2022.0,0.036346155768561414,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+,,United States,2023.0,0.04683568718463157,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+,,United States,2021.0,0.019186049507876293,1,Kirkland & Ellis LLP,0.0,0.0,1,1,surprise_arb
+,,United States,2022.0,-0.0430910723762582,1,__OTHER__,0.0,1.0,1,1,surprise_arb
+,,United States,2025.0,0.042110822650068644,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+,,United States,2024.0,-0.034784809547686445,1,__MISSING__,0.0,1.0,1,1,surprise_arb
+,,United States,2025.0,0.03131762661386906,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+,,United States,2022.0,0.005388795069082405,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+,,United Kingdom,2025.0,0.04799464110265096,1,__MISSING__,0.0,0.0,0,0,surprise_arb
+,,United States,2025.0,0.04590142169975776,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+,,United States,2000.0,0.032409509303161735,1,__OTHER__,0.0,0.0,0,0,surprise_arb
+"Team, Inc.","QualSpec, Inc.",United States,2015.0,0.032352433908074,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+"UNIC Capital Management Co., Ltd.",Xcerra Corp.,United States,2017.0,0.04981807143725503,1,Wilson Sonsini Goodrich & Rosati,0.0,1.0,0,0,surprise_arb
+"Noveon International, Inc.; Emerald Performance Materials LLC","Noveon International, Inc. /Performance Materials Division/",United States,2006.0,0.048178406475173574,1,Kirkland & Ellis LLP,0.0,0.0,1,1,surprise_arb
+Maytag Corp.,Amana Appliances Unit,United States,2001.0,0.04603144766615454,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+"Legg Mason, Inc.",ROYCE & ASSOCIATES LLC,United States,2001.0,0.044435271978065245,1,__MISSING__,0.0,0.0,0,0,surprise_arb
+Yara International ASA,"Terra Industries, Inc.",United States,2010.0,0.011305059702167611,1,__OTHER__,0.0,1.0,1,1,surprise_arb
+,,United States,2025.0,0.017507892744944225,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+"Forming Technologies, Inc.",Metaldyne Corp. /North American Forging Business/,United States,2006.0,0.00951113648747412,1,__OTHER__,0.0,1.0,0,0,surprise_arb
+"Lippert Components, Inc.",Curt Manufacturing LLC,United States,2019.0,0.04014092254734247,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+Wilton Reassurance Co.,"HealthMarkets, Inc. /3 Life Insurance Businesses/",United States,2008.0,0.0497765028036364,1,__OTHER__,0.0,1.0,0,0,surprise_arb
+Teradata Corp.,"Aster Data Systems, Inc.",United States,2011.0,0.03883272552820064,1,Wilson Sonsini Goodrich & Rosati,0.0,0.0,1,1,surprise_arb
+GP Investments SA,"Pride International, Inc. /Latin American Land Drilling Op/",United States,2007.0,0.013708541679436418,1,__OTHER__,0.0,1.0,0,0,surprise_arb
+,,United States,2021.0,-0.002218717766283757,1,__OTHER__,0.0,0.0,0,0,surprise_arb
+,,United States,2024.0,0.020089630619715942,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+,,United States,2021.0,0.0034821427375620294,1,__MISSING__,0.0,1.0,0,0,surprise_arb
+,,United States,2025.0,0.008302973270981052,1,__MISSING__,0.0,1.0,0,0,surprise_arb
+,,United States,2022.0,-0.016270125100954658,1,Latham & Watkins LLP,0.0,1.0,1,1,surprise_arb
+,,United States,2023.0,0.04722798018023652,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+"Roper Industries, Inc.","TransCore Holdings, Inc.",United States,2004.0,0.04940465418112701,1,__MISSING__,0.0,0.0,1,1,surprise_arb
+"Virtus Investment Partners, Inc.",RidgeWorth Capital Management LLC,United States,2016.0,0.017708255767656455,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+Perot Systems Corp.,"QSS Group, Inc.",United States,2006.0,0.04429571961662574,1,__OTHER__,0.0,0.0,1,1,surprise_arb
+Sibanye Gold Ltd.,Stillwater Mining Co.,United States,2016.0,-0.03466767535104603,1,__OTHER__,0.0,1.0,1,1,surprise_arb
+IBERIABANK Corp.,"Georgia Commerce Bancshares, Inc.",United States,2014.0,0.027932578746314662,1,__OTHER__,0.0,1.0,0,0,surprise_arb
+,,United States,2014.0,0.039560515834505934,1,__OTHER__,0.0,1.0,1,0,surprise_arb

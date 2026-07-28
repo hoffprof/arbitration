@@ -1,0 +1,13 @@
+firm,n_major_x_major,mismatch_n,mismatch_rate
+"Skadden, Arps, Slate, Meagher & Flom LLP",393,3,0.007633587786259542
+Kirkland & Ellis LLP,382,4,0.010471204188481676
+Latham & Watkins LLP,326,10,0.03067484662576687
+"Wachtell, Lipton, Rosen & Katz",291,3,0.010309278350515464
+Simpson Thacher & Bartlett LLP,231,8,0.03463203463203463
+Sullivan & Cromwell LLP,203,4,0.019704433497536946
+"Weil, Gotshal & Manges LLP",192,5,0.026041666666666668
+Davis Polk & Wardwell LLP,190,5,0.02631578947368421
+"Gibson, Dunn & Crutcher LLP",159,3,0.018867924528301886
+Wilson Sonsini Goodrich & Rosati,140,7,0.05
+__OTHER__,4784,163,0.03407190635451505
+__MISSING__,2045,87,0.04254278728606357

@@ -1,0 +1,9 @@
+# Pinned to the environment that generated tests/goldens/.
+# pandas value_counts() tie order is version-sensitive (pandas 3.x reorders
+# tied counts in foreign_target_trend / nyarko_drilldown) — do not bump
+# pandas without regenerating the goldens.
+numpy==2.0.2
+pandas==2.3.3
+matplotlib==3.9.4
+statsmodels==0.14.6
+scipy==1.13.1

@@ -1,0 +1,50 @@
+====================================================================================================
+Law-firm effects: how much do counsel fixed effects do?
+====================================================================================================
+N (analysis sample) = 11,179
+R² without counsel FE: 0.1838
+R² with    counsel FE: 0.1854
+ΔR² attributable to counsel FE: +0.0016
+
+Main coefficient changes when counsel FE are added:
+  Variable                               Without FE       With FE    Δ (with-without)
+-----------------------------------------------------------------------------------
+  log(deal size + 1) [$M]                   0.1615pp      0.1425pp           -0.0190pp
+  Target is public                         -7.4600pp     -7.6647pp           -0.2048pp
+  Target is foreign                        23.1659pp     23.3362pp           +0.1702pp
+  Target is PE-owned                       -2.4303pp     -2.4833pp           -0.0529pp
+  Delaware law                             11.9640pp     11.9624pp           -0.0016pp
+  New York law                             10.6144pp     10.5490pp           -0.0654pp
+  California law                           16.8654pp     17.1343pp           +0.2689pp
+  Delaware forum                          -22.9755pp    -23.0558pp           -0.0803pp
+  New York forum                          -16.7385pp    -16.8288pp           -0.0902pp
+  California forum                        -17.0980pp    -17.1322pp           -0.0342pp
+
+Joint Wald F-test on counsel FE = 0 (all 11 firm dummies jointly):
+  F = 4.746   p = 0.0005332
+
+Per-firm decomposition (top-10 acquirer-counsel firms):
+  Firm                                               N  Raw rate   Predicted    Residual
+--------------------------------------------------------------------------------------
+  Skadden, Arps, Slate, Meagher & Flom LLP         432     5.32%       5.58%      -0.26pp
+  Kirkland & Ellis LLP                             357     3.08%       3.98%      -0.90pp
+  Latham & Watkins LLP                             335     5.97%       6.69%      -0.72pp
+  Wachtell, Lipton, Rosen & Katz                   318     1.57%       1.16%      +0.41pp
+  Simpson Thacher & Bartlett LLP                   253     2.77%       2.87%      -0.10pp
+  Sullivan & Cromwell LLP                          224     4.02%       2.40%      +1.62pp
+  Weil, Gotshal & Manges LLP                       194     2.06%       3.41%      -1.34pp
+  Davis Polk & Wardwell LLP                        185     3.24%       2.64%      +0.61pp
+  Gibson, Dunn & Crutcher LLP                      159     3.77%       5.21%      -1.43pp
+  Wilson Sonsini Goodrich & Rosati                 167     3.59%       9.26%      -5.66pp
+
+Reference categories (not in top-10):
+  __OTHER__                                      5,893     8.16%       7.49%      +0.67pp
+  __MISSING__                                    2,662    11.61%      12.52%      -0.91pp
+
+Interpretation:
+  Raw rate     = unconditional arb rate among this firm's deals
+  Predicted    = arb rate the firm would have if its deals had average drafting tendencies
+                 (predicted from deal characteristics, with counsel FE excluded)
+  Residual     = Raw − Predicted = the part of the firm's arb rate not explained by
+                 its deal mix. A near-zero residual means the firm follows the deal-mix
+                 story; a large positive/negative residual is firm-level drafting preference.

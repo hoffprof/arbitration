@@ -1,0 +1,163 @@
+acquirer,n_deals,arb_rate,n_arb
+3M Co.,7,0.0,0
+"ADC Telecommunications, Inc.",7,0.14285714285714285,1
+"AMN Healthcare Services, Inc.",5,0.0,0
+"ARRIS Group, Inc.",5,0.0,0
+"AT&T, Inc.",9,0.0,0
+Abbott Laboratories,11,0.09090909090909091,1
+"Alcoa, Inc.",5,0.0,0
+"Alexion Pharmaceuticals, Inc.",6,0.0,0
+Allergan Plc,5,0.0,0
+"Allergan, Inc.",7,0.14285714285714285,1
+American Midstream Partners LP,5,0.0,0
+"American Realty Capital Properties, Inc.",5,0.0,0
+"Amgen, Inc.",6,0.0,0
+"Apollo Global Management, Inc. /Private Equity/",10,0.0,0
+Apollo Management LP,7,0.0,0
+"Applied Materials, Inc.",6,0.0,0
+"Arrow Electronics, Inc.",5,0.0,0
+AstraZeneca Plc,5,0.0,0
+Atlas Pipeline Partners LP,5,0.4,2
+Avago Technologies Ltd.,5,0.0,0
+"B&G Foods, Inc.",7,0.14285714285714285,1
+BAIN CAPITAL LLC,5,0.0,0
+BB&T Corp.,9,0.0,0
+"BankNorth Group, Inc.",7,0.0,0
+"Berkshire Hathaway, Inc.",13,0.0,0
+"Berkshire Hills Bancorp, Inc.",6,0.0,0
+Boyd Gaming Corp.,8,0.0,0
+Bristol Myers Squibb Co.,6,0.0,0
+Broadcom Corp.,9,0.3333333333333333,3
+"CIT Group, Inc.",5,0.0,0
+"Cardinal Health, Inc.",7,0.14285714285714285,1
+Cendant Corp.,6,0.0,0
+"Cephalon, Inc.",7,0.0,0
+Cerberus Capital Management LP,8,0.0,0
+"Church & Dwight Co., Inc.",5,0.2,1
+"Cisco Systems, Inc.",8,0.0,0
+Clayton Dubilier & Rice LLC,7,0.0,0
+"Clean Harbors, Inc.",5,0.0,0
+Computer Sciences Corp.,5,0.0,0
+"Concho Resources, Inc.",5,0.0,0
+Cott Corp. (Canada),6,0.16666666666666666,1
+Danaher Corp.,10,0.1,1
+"Dell, Inc.",5,0.0,0
+Devon Energy Corp.,6,0.0,0
+EMC Corp.,8,0.0,0
+Eli Lilly & Co.,8,0.0,0
+"Emergent BioSolutions, Inc.",5,0.0,0
+"Encore Capital Group, Inc.",5,0.4,2
+Energy Transfer Partners LP /Old/,5,0.0,0
+"Entegris, Inc.",5,0.0,0
+Enterprise Products Partners LP,5,0.0,0
+"Express Scripts, Inc.",5,0.0,0
+F.N.B. Corp. (Pennsylvania),5,0.0,0
+"Fidelity National Financial, Inc.",6,0.0,0
+"Fidelity National Information Services, Inc.",5,0.0,0
+Fifth Third Bancorp,6,0.0,0
+"Fortis, Inc.",5,0.0,0
+General Dynamics Corp.,8,0.0,0
+Genesis Energy LP,6,0.0,0
+Genzyme Corp.,5,0.0,0
+"Gilead Sciences, Inc.",10,0.2,2
+GlaxoSmithKline Plc,5,0.0,0
+"Global Payments, Inc.",5,0.2,1
+Harris Corp.,8,0.25,2
+Harsco Corp.,5,0.4,2
+Hewlett-Packard Co.,11,0.0,0
+"Hologic, Inc.",6,0.0,0
+Hormel Foods Corp.,6,0.16666666666666666,1
+IBERIABANK Corp.,6,0.3333333333333333,2
+"Insight Enterprises, Inc.",5,0.2,1
+Integra LifeSciences Holdings Corp.,6,0.0,0
+Intel Corp.,6,0.0,0
+"Intercontinental Exchange, Inc.",5,0.0,0
+International Business Machines Corp.,15,0.0,0
+"Inverness Medical Innovations, Inc.",6,0.16666666666666666,1
+Invitrogen Corp.,7,0.0,0
+Johnson & Johnson,8,0.0,0
+Kirby Corp.,5,0.4,2
+Koninklijke Philips Electronics NV,6,0.0,0
+Laboratory Corp. of America Holdings,7,0.0,0
+"Level 3 Communications, Inc.",8,0.0,0
+M&T Bank Corp.,6,0.0,0
+MPLX LP,5,0.0,0
+Mallinckrodt Plc,6,0.0,0
+Marvell Technology Group Ltd.,5,0.0,0
+Medicis Pharmaceutical Corp.,5,0.2,1
+"Medtronic, Inc.",5,0.0,0
+"Merck & Co., Inc.",5,0.0,0
+"Microchip Technology, Inc.",7,0.0,0
+Microsemi Corp.,6,0.0,0
+MidAmerican Energy Holdings Co.,6,0.0,0
+"Molina Healthcare, Inc.",5,0.0,0
+NGL Energy Partners LP,6,0.16666666666666666,1
+National City Corp.,5,0.0,0
+Nordson Corp.,5,0.6,3
+"Nuance Communications, Inc.",12,0.0,0
+"OceanFirst Financial Corp.; OceanFirst Bank, NA",5,0.0,0
+Open Text Corp.,8,0.0,0
+Oracle Corp.,19,0.0,0
+"PTC, Inc.",5,0.0,0
+Parker-Hannifin Corp.,5,0.0,0
+"Penn National Gaming, Inc.",8,0.0,0
+Pfizer Inc.,12,0.0,0
+"Pitney Bowes, Inc.",5,0.0,0
+Plains Exploration & Production Co.,5,0.0,0
+Platinum Equity Advisors LLC,8,0.0,0
+"Post Holdings, Inc.",6,0.0,0
+"Prosperity Bancshares, Inc.",5,0.0,0
+"Quest Diagnostics, Inc.",5,0.0,0
+R.R. Donnelley & Sons Co.,6,0.0,0
+Regency Energy Partners LP,7,0.0,0
+Roche Holding AG,6,0.0,0
+"SAP America, Inc.",5,0.0,0
+SIRIS Capital Group LLC,8,0.0,0
+STERIS Corp.,5,0.0,0
+Shire Plc,6,0.0,0
+Simmons First National Corp.,7,0.0,0
+Sprint Nextel Corp.,6,0.0,0
+Stryker Corp.,7,0.0,0
+"Susquehanna Bancshares, Inc.",5,0.0,0
+Symantec Corp.,7,0.0,0
+"Synopsys, Inc.",7,0.0,0
+TPG Capital LLC,10,0.1,1
+Targa Resources Partners LP,6,0.0,0
+"Teradyne, Inc.",5,0.2,1
+Teva Pharmaceutical Industries Ltd.,8,0.0,0
+The Blackstone Group LP,8,0.0,0
+The Carlyle Group LP (Corporate Private Equity),5,0.0,0
+The E.W. Scripps Co.,5,0.0,0
+The J. M. Smucker Co.,6,0.0,0
+The Medicines Co.,5,0.2,1
+"The PNC Financial Services Group, Inc.",6,0.0,0
+"The South Financial Group, Inc.",5,0.0,0
+"Thermo Fisher Scientific, Inc.",7,0.14285714285714285,1
+Thoma Bravo LLC,13,0.0,0
+"TransDigm Group, Inc.",5,0.0,0
+"TreeHouse Foods, Inc.",6,0.0,0
+Tyco International Ltd.,8,0.0,0
+USA Interactive,5,0.0,0
+"United Community Banks, Inc.",5,0.0,0
+"United Rentals, Inc.",7,0.0,0
+"VMware, Inc.",5,0.0,0
+"Valeant Pharmaceuticals International, Inc.",8,0.125,1
+Valero Energy Corp.,7,0.14285714285714285,1
+Valero Energy Partners LP,5,0.0,0
+Valley National Bancorp,8,0.0,0
+"ValueClick, Inc.",5,0.2,1
+Vanguard Natural Resources LLC,5,0.0,0
+"Ventas, Inc.",9,0.0,0
+Veritas Capital Fund Management LLC,5,0.0,0
+"Verizon Communications, Inc.",6,0.0,0
+Vista Equity Partners Management LLC,8,0.0,0
+Walgreen Co.,5,0.0,0
+"Washington Mutual, Inc.",5,0.0,0
+"Waste Connections, Inc. /Old/",5,0.0,0
+"Watson Pharmaceuticals, Inc.",5,0.4,2
+Wells Fargo & Co.,5,0.0,0
+"WesBanco, Inc.",5,0.0,0
+Williams Partners LP /Old/,5,0.0,0
+"Yahoo!, Inc.",5,0.0,0
+"eBay, Inc.",5,0.0,0
+"salesforce.com, inc.",8,0.125,1

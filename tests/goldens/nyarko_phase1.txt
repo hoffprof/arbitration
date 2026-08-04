@@ -1,0 +1,165 @@
+============================================================================================
+Nyarko Phase 1: Three Stickiness Tests Adapted for M&A Arbitration
+============================================================================================
+Total rows: 13,962   Arb=1: 1194   Arb rate: 8.55%
+
+============================================================================================
+Test 1: Within-company arbitration consistency (Nyarko Figure 2 analogue)
+============================================================================================
+Total distinct acquirers with arbAI known: 5,149
+Acquirers with ≥ 2 deals: 1,327
+Acquirers with ≥ 5 deals: 162
+Acquirers with ≥10 deals: 12
+
+Distribution of arb rate among acquirers with ≥ 5 deals:
+  N acquirers in this set: 162  (total deals: 1,045)
+  Acquirers with arb rate exactly 0% (never arbitrate):  130  (80.2% of repeat acquirers)
+  Acquirers with arb rate strictly > 0 and < 1:          32  (19.8%)
+  Acquirers with arb rate exactly 1 (always arbitrate):  0  (0.0%)
+
+Histogram of repeat-acquirer arb rate (binned, ≥5 deals):
+  0%           130   ██████████████████████████
+  0-10%          3   
+  10-25%        21   ████
+  25-50%         7   █
+  50-75%         1   
+  75-99%         0   
+  100%           0   
+
+Among repeat acquirers (≥5 deals) who arbitrate at least once,
+what fraction of their deals arbitrate? (sharper Nyarko-style test)
+  N acquirers with ≥1 arb=1 deal: 32
+  Mean within-acquirer arb rate (conditional on ≥1):  22.44%
+  Median:  20.00%
+  IQR:     [14.29, 27.08]
+
+Top 15 most prolific acquirers (by deal count) and their arb rates:
+  Acquirer                                                   n  arb=1     rate
+---------------------------------------------------------------------------
+  Oracle Corp.                                              19      0    0.00%
+  International Business Machines Corp.                     15      0    0.00%
+  Berkshire Hathaway, Inc.                                  13      0    0.00%
+  Thoma Bravo LLC                                           13      0    0.00%
+  Pfizer Inc.                                               12      0    0.00%
+  Nuance Communications, Inc.                               12      0    0.00%
+  Hewlett-Packard Co.                                       11      0    0.00%
+  Abbott Laboratories                                       11      1    9.09%
+  TPG Capital LLC                                           10      1   10.00%
+  Apollo Global Management, Inc. /Private Equity/           10      0    0.00%
+  Danaher Corp.                                             10      1   10.00%
+  Gilead Sciences, Inc.                                     10      2   20.00%
+  BB&T Corp.                                                 9      0    0.00%
+  Broadcom Corp.                                             9      3   33.33%
+  Ventas, Inc.                                               9      0    0.00%
+
+============================================================================================
+Test 2: Predicted-vs-actual anomalies (Spec 7 LPM predictions)
+============================================================================================
+Spec (7) refit on N = 11,179; R² = 0.1854
+  'Missing arb' (predicted ≥ 25%, actual = 0):  n = 680
+  'Surprise arb' (predicted ≤ 5%, actual = 1):  n = 72
+
+--- Missing arb (high prediction, no clause) (n = 680) ---
+  Mean predicted Pr(arb=1):    31.95%
+  Median predicted Pr(arb=1):  30.16%
+  Foreign target share:        63.09%
+  Public target share:         12.35%
+  DE law share:                40.44%
+  DE forum share:              16.03%
+  Counsel-known rate:          60.44%
+  Mean year:                   2016.4
+  Counsel breakdown:
+    __OTHER__                                                333  ( 49.0%)
+    __MISSING__                                              269  ( 39.6%)
+    Skadden, Arps, Slate, Meagher & Flom LLP                  17  (  2.5%)
+    Latham & Watkins LLP                                      15  (  2.2%)
+    Kirkland & Ellis LLP                                      10  (  1.5%)
+    Wilson Sonsini Goodrich & Rosati                           8  (  1.2%)
+    Davis Polk & Wardwell LLP                                  7  (  1.0%)
+    Simpson Thacher & Bartlett LLP                             6  (  0.9%)
+    Wachtell, Lipton, Rosen & Katz                             4  (  0.6%)
+    Sullivan & Cromwell LLP                                    4  (  0.6%)
+    Weil, Gotshal & Manges LLP                                 4  (  0.6%)
+    Gibson, Dunn & Crutcher LLP                                3  (  0.4%)
+
+--- Surprise arb (low prediction, has clause) (n = 72) ---
+  Mean predicted Pr(arb=1):    2.02%
+  Median predicted Pr(arb=1):  2.50%
+  Foreign target share:        0.00%
+  Public target share:         36.11%
+  DE law share:                69.44%
+  DE forum share:              69.44%
+  Counsel-known rate:          65.28%
+  Mean year:                   2016.8
+  Counsel breakdown:
+    __OTHER__                                                 34  ( 47.2%)
+    __MISSING__                                               25  ( 34.7%)
+    Kirkland & Ellis LLP                                       3  (  4.2%)
+    Gibson, Dunn & Crutcher LLP                                2  (  2.8%)
+    Latham & Watkins LLP                                       2  (  2.8%)
+    Wilson Sonsini Goodrich & Rosati                           2  (  2.8%)
+    Skadden, Arps, Slate, Meagher & Flom LLP                   1  (  1.4%)
+    Weil, Gotshal & Manges LLP                                 1  (  1.4%)
+    Sullivan & Cromwell LLP                                    1  (  1.4%)
+    Davis Polk & Wardwell LLP                                  1  (  1.4%)
+
+============================================================================================
+Test 3: Forum-law mismatch as drafting-care index (Nyarko style)
+============================================================================================
+Definitions (among deals with both colAI and cofAI non-null):
+  MATCHED:    (DE law + DE forum), (NY law + NY forum), (CA law + CA forum)
+  MISMATCHED: any other combination of (major law) × (major forum) where
+              the law and forum jurisdictions disagree, e.g.
+              DE law + NY forum, NY law + DE forum, CA law + DE forum, etc.
+  EXCLUDED:   deals where law or forum is missing, or where law/forum is
+              'Other' (cof=0 / col=0) — these are non-major and don't
+              represent a clean mismatch test.
+
+Major-law × major-forum subsample: N = 9,336
+  Matched:    9,034  (96.77%)
+  Mismatched: 302  (3.23%)
+
+Law (rows) × Forum (cols) cross-tab (major × major):
+               DE excl      NY   DE n-excl      CA     Total
+  DE law          7124     165         109      68     7,466
+  NY law            54    1602           1       9     1,666
+  CA law             2       3           0     199       204
+
+Mismatch rate by acquirer counsel (top-10 firms + Other + Missing):
+  Firm                                                        n   mismatch     rate
+---------------------------------------------------------------------------------
+  Skadden, Arps, Slate, Meagher & Flom LLP                  393         3    0.76%
+  Kirkland & Ellis LLP                                      382         4    1.05%
+  Latham & Watkins LLP                                      326        10    3.07%
+  Wachtell, Lipton, Rosen & Katz                            291         3    1.03%
+  Simpson Thacher & Bartlett LLP                            231         8    3.46%
+  Sullivan & Cromwell LLP                                   203         4    1.97%
+  Weil, Gotshal & Manges LLP                                192         5    2.60%
+  Davis Polk & Wardwell LLP                                 190         5    2.63%
+  Gibson, Dunn & Crutcher LLP                               159         3    1.89%
+  Wilson Sonsini Goodrich & Rosati                          140         7    5.00%
+  __OTHER__                                               4,784       163    3.41%
+  __MISSING__                                             2,045        87    4.25%
+
+============================================================================================
+Tests 2 × 3: Do firms with high mismatch rates also have more anomalies?
+============================================================================================
+Per-firm: mismatch rate vs. missing-arb rate among high-prediction deals
+  Firm                                                     mismatch  missing(n_hp)  missing %
+-------------------------------------------------------------------------------------------
+  Skadden, Arps, Slate, Meagher & Flom LLP                    0.76%            29     58.62%
+  Kirkland & Ellis LLP                                        1.05%            15     66.67%
+  Latham & Watkins LLP                                        3.07%            29     51.72%
+  Wachtell, Lipton, Rosen & Katz                              1.03%             4    100.00%
+  Simpson Thacher & Bartlett LLP                              3.46%            13     46.15%
+  Sullivan & Cromwell LLP                                     1.97%             9     44.44%
+  Weil, Gotshal & Manges LLP                                  2.60%             4    100.00%
+  Davis Polk & Wardwell LLP                                   2.63%            10     70.00%
+  Gibson, Dunn & Crutcher LLP                                 1.89%             5     60.00%
+  Wilson Sonsini Goodrich & Rosati                            5.00%            10     80.00%
+  __OTHER__                                                   3.41%           565     58.94%
+  __MISSING__                                                 4.25%           444     60.59%
+
+Across-firm correlation (n = 12 firms):
+  Pearson r  = -0.102   p = 0.751
+  Spearman ρ = -0.063   p = 0.846

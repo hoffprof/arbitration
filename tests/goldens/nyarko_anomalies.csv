@@ -1,0 +1,681 @@
+acquirer,target,target_country,year,pred_arb,arbAI_int,counsel_cat,target_is_foreign,target_is_public,de_law,de_forum,anomaly
+"Lexmark International, Inc.",BDGB Enterprise Software (LUX) SCA,Luxembourg,2012.0,0.2729029101311017,0,__MISSING__,1.0,0.0,1,1,missing_arb
+Patina Oil & Gas Corp.,"Bravo Natural Resources, Inc.",United States,2002.0,0.26766393440847464,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Nevstar Corp.,Dollar Come Investments Ltd.,China,2008.0,0.4750658421484073,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Siebel Systems, Inc.",Eontec Ltd.,Ireland,2004.0,0.37431785770698905,0,__MISSING__,1.0,0.0,0,0,missing_arb
+M2 Telecommunications Group Ltd.,Primus Telecom Holdings Pty Ltd.,Australia,2012.0,0.4279051695524029,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"Sykes Enterprises, Inc.","Alpine Access, Inc.",United States,2012.0,0.3063455112730615,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Sykes Enterprises, Inc.",Clear Link Technologies LLC,United States,2016.0,0.2845192808559092,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Chiquita Brands International, Inc.",Fyffes Ltd.,Ireland,2014.0,0.29654246083550206,0,__OTHER__,1.0,1.0,0,0,missing_arb
+Marubeni Corp.,Mirant Corp. /Caribbean Business/,Trinidad and Tobago,2007.0,0.2930437029439329,0,Latham & Watkins LLP,1.0,0.0,0,0,missing_arb
+,,Argentina,2024.0,0.36083615237999356,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.25225867715308264,0,__MISSING__,0.0,0.0,0,0,missing_arb
+Genesee & Wyoming Australia Pty Ltd.,Glencore Plc /Hunter Valley Operations/,Australia,2016.0,0.44197728746520376,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"FactSet Research Systems, Inc.",BI-SAM Technologies SA,France,2017.0,0.32319927618491767,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Imation Corp.,TDK Corp. /Recording Media Distribution Ops./,Japan,2007.0,0.35054951538836404,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"AVAX Technologies, Inc.",Genopoietic SA,France,2000.0,0.305202574817023,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Marathon Oil Corp.,Marathon Ashland Petroleum LLC,United States,2004.0,0.25457643916950495,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"Ingram Micro, Inc.",Tech Pacific Australia Pty Ltd.,Australia,2004.0,0.3727261806306145,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"New York Health Care, Inc.",Bio Balance Corp.,United States,2001.0,0.260484671750105,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"Universal Electronics, Inc.",Enson Assets Ltd.,China,2010.0,0.4141614030222834,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Universal Corp.,"FruitSmart, Inc.",United States,2019.0,0.3177553144185771,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Israel,2022.0,0.35114655560755076,0,__OTHER__,1.0,1.0,0,0,missing_arb
+Singapore Power & Gas,TXU Australia Holdings Partnership LP,Australia,2004.0,0.35834306055596543,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"8x8, Inc.",8x8 International Pte Ltd.,Singapore,2019.0,0.3045804968989211,0,Latham & Watkins LLP,1.0,0.0,0,0,missing_arb
+Inktomi Corp.,"FastForward Networks, Inc.",United States,2000.0,0.2515397812239771,0,"Skadden, Arps, Slate, Meagher & Flom LLP",0.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.2526610058833649,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,United States,2021.0,0.2524976991614341,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"Thoma Cressey Bravo, Inc.; Acresso Software, Inc.",Macrovision Corp. /Software Business Unit/,United States,2008.0,0.2837654427349821,0,Kirkland & Ellis LLP,0.0,0.0,1,0,missing_arb
+"McDermott International, Inc.",Chicago Bridge & Iron Co. NV,Netherlands,2017.0,0.2754495893926305,0,__OTHER__,1.0,1.0,1,1,missing_arb
+Rayovac Corp.,Tetra GmbH,Germany,2005.0,0.32802987770782327,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Oriental Financial Group, Inc.",Banco Bilbao Vizcaya Argentaria SA /Puerto Rico Business/,Puerto Rico,2012.0,0.29082057393740673,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Oriental Bank,Bank of Nova Scotia /Puerto Rico & US Virgin Islands Ops/,Puerto Rico,2019.0,0.27445597589474224,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,0,0,missing_arb
+"Startek, Inc.",Aegis Ltd.,India,2018.0,0.28274323784606015,0,__OTHER__,1.0,0.0,1,1,missing_arb
+"Peregrine Systems, Inc.","Extricity, Inc.",United States,2001.0,0.2507370006733844,0,Wilson Sonsini Goodrich & Rosati,0.0,0.0,0,0,missing_arb
+,,France,2008.0,0.31883055609011657,0,__MISSING__,1.0,1.0,0,0,missing_arb
+Government of China; China Three Gorges Corp.; China Yangtze Power International Hong Kong Co. Ltd.,Sempra Energy /Peruvian Business/,Peru,2019.0,0.31622936281794495,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Delta Galil Industries Ltd.,VF Corp. /Contemporary Premium Brand Business/,Singapore,2016.0,0.3976834851130016,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,0,0,missing_arb
+RC2 Corp.,Publications International Ltd. /Children's Publishing Div/,United States,2008.0,0.29868924472182656,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Comfort Systems USA, Inc.","TAS Energy, Inc.",United States,2020.0,0.2912154176843697,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Italy,2024.0,0.3283933114717091,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Brazil,2019.0,0.37960992719694736,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Quokka Sports, Inc.","Total Sports, Inc.",United States,2000.0,0.2743442675156364,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"Silicon Laboratories, Inc.",Energy Micro AS,Norway,2013.0,0.5029514179900405,0,__OTHER__,1.0,0.0,1,0,missing_arb
+"Pixelworks, Inc.",REOTrans LLC,United States,2005.0,0.3167548393015581,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,China,2024.0,0.434529222740706,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Annaly Capital Management, Inc.",MTGE Investment Corp.,Belgium,2018.0,0.2544090856941746,0,"Wachtell, Lipton, Rosen & Katz",1.0,1.0,0,0,missing_arb
+UCB SA,"Solutia, Inc. /Resins Additives & Adhesives Businesses/",Germany,2002.0,0.31123366329119023,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,Germany,2023.0,0.3008765369144471,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,United States,2022.0,0.27435876859305536,0,__OTHER__,0.0,0.0,1,0,missing_arb
+NVIDIA Corp.,Mellanox Technologies Ltd.,Israel,2019.0,0.36026211965958294,0,__OTHER__,1.0,1.0,0,0,missing_arb
+Apax Partners Midmarket SAS,Career Education Corp. /European Education Ops/,France,2013.0,0.409673930532339,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"Amkor Technology, Inc.",IBM Corp. /Singapore Test Operations/,Singapore,2004.0,0.4100213513336482,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Del Monte Fresh Produce N.A., Inc.","Mann Packing Co., Inc.",United States,2018.0,0.313168885269334,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"BioMarin Pharmaceutical, Inc.",Prosensa Holding NV,Netherlands,2014.0,0.2507438130887625,0,__MISSING__,1.0,1.0,0,0,missing_arb
+Broadcom Corp.,"SiByte, Inc.",United States,2000.0,0.27230583934066027,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"Innospec, Inc.",Huntsman Corp. /European Personal Care & Home Care Business /,Belgium,2016.0,0.4240239249896252,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Strategic Hotels & Resorts, Inc.","Essex House (NY), Inc.",United States,2012.0,0.2648111685701601,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"Gourmet Herb Growers, Inc.",Hong Kong Winalite Group Ltd.,Hong Kong,2008.0,0.5408057877070903,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"Overture Services, Inc.",Fast Search & Transfer ASA /Web Search Unit/,Norway,2003.0,0.27393619234905686,0,__MISSING__,1.0,1.0,0,0,missing_arb
+Eutelsat Communications SA,SatÃ©lites Mexicanos SA de CV,Mexico,2013.0,0.2762046524040934,0,__OTHER__,1.0,0.0,1,1,missing_arb
+Peabody Energy Corp.,Excel Coal Ltd.,Australia,2006.0,0.2561748394408948,0,__MISSING__,1.0,1.0,0,0,missing_arb
+"eBay, Inc.",Skype Technologies SA,Luxembourg,2005.0,0.39254689222912315,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Blucora, Inc.","1st Global, Inc.",United States,2019.0,0.2565991933848952,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,United States,2022.0,0.3303619017382477,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,Luxembourg,2025.0,0.3769108648900801,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Asia Properties, Inc.",Asia Innovation Technology Ltd.,British Virgin Islands,2015.0,0.31835666427986553,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2023.0,0.27412159365461636,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Archer-Daniels-Midland Co.,Minnesota Corn Processor LLC,United States,2002.0,0.2564045576229482,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,United States,2022.0,0.2608449674076306,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Vector Capital Corp.,"RAE Systems, Inc.",Denmark,2011.0,0.26094323452580975,0,__OTHER__,1.0,1.0,1,1,missing_arb
+Indorama Ventures Holdings LP,Huntsman International LLC /Chemical Intermediates Bus/,Singapore,2019.0,0.3253832034193307,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,France,2010.0,0.38570933270426583,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Charter Communications, Inc. /Old/","AT&T Broadband LLC /AT&T Cable Systems in NV, IL, AL & MO/",United States,2001.0,0.2681731532843036,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Oaktree Capital Management LLC; PA Meadows LLC,Magna Entertainment Corp. /Meadows Operations (3)/,United States,2005.0,0.2544281559855607,0,__OTHER__,0.0,0.0,0,0,missing_arb
+Finisar Corp.,"Demeter Technologies, Inc.",United States,2000.0,0.2687427537557909,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"Web.com Group, Inc.","Yodle, Inc.",United States,2016.0,0.31005859817784903,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Markel Corp.,Alterra Capital Holdings Ltd.,Bermuda,2012.0,0.3130104397574253,0,__OTHER__,1.0,1.0,0,0,missing_arb
+Concentra Operating Corp.,Beech Street Corp.,United States,2005.0,0.33668757753630557,0,__OTHER__,0.0,0.0,0,0,missing_arb
+Santander BanCorp.,"Island Finance Puerto Rico, Inc.",Puerto Rico,2006.0,0.3216754275337343,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"RTI Biologics, Inc.","Pioneer Surgical Technology, Inc.",United States,2013.0,0.2652593783460743,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Australia,2024.0,0.4205451117277309,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Reliance Gateway Net Ltd.,Flag Telecom Holding Ltd.,Bermuda,2003.0,0.2954975713450947,0,Davis Polk & Wardwell LLP,1.0,1.0,0,0,missing_arb
+Frontier Oil Corp.,Holly Corp.,United States,2003.0,0.2905898113353758,0,__MISSING__,0.0,1.0,1,0,missing_arb
+"Tremco, Inc.",illbruck GmbH /Sealant Systems Division/,Germany,2005.0,0.409271505906566,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"Chanticleer Holdings, Inc.","Texas Wings, Inc.",United States,2008.0,0.2771253043003982,0,Latham & Watkins LLP,0.0,0.0,1,0,missing_arb
+"BearingPoint, Inc.",KPMG Consulting AG,Germany,2002.0,0.3384537704678584,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Hong Kong,2008.0,0.3152572852830622,0,__MISSING__,1.0,1.0,0,0,missing_arb
+Macquarie Bank Ltd. (Private Banking),"NTL, Inc. /Australian Broadcast Business/",Australia,2002.0,0.29658963228858976,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Coach, Inc.","Coach Japan, Inc.",Japan,2005.0,0.35770917733490265,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Polycom, Inc.",Polycom Israel Ltd.,Israel,2000.0,0.3100640868861988,0,Wilson Sonsini Goodrich & Rosati,1.0,1.0,1,0,missing_arb
+TTM Hong Kong Ltd.,Meadville Holdings Ltd. /Printed Circuit Board Business (4)/,Hong Kong,2009.0,0.3099316236188025,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,United States,2021.0,0.2925356743851278,0,__MISSING__,0.0,0.0,1,0,missing_arb
+The Blackstone Group LP,New Skies Satellites NV,Netherlands,2004.0,0.3279724201859411,0,__MISSING__,1.0,1.0,0,0,missing_arb
+,,United States,2025.0,0.3037256914964007,0,__MISSING__,0.0,0.0,0,0,missing_arb
+"Allscripts Healthcare Solutions, Inc.",dbMotion Ltd.,Israel,2013.0,0.2853703871466842,0,__OTHER__,1.0,0.0,1,1,missing_arb
+"Beacon Roofing Supply, Inc.","SDI Holding, Inc.",United States,2005.0,0.27580565031779275,0,__OTHER__,0.0,0.0,1,0,missing_arb
+ProAssurance Corp.,Podiatry Insurance Co of America,United States,2008.0,0.25708200452802227,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Malaysia,2025.0,0.5118251789980919,0,Wilson Sonsini Goodrich & Rosati,1.0,0.0,1,0,missing_arb
+Inergy LP,Star Gas Propane LP,United States,2004.0,0.2879921516541277,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Inergy Propane LLC,Liberty Propane LP,United States,2010.0,0.25852637213490814,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Prudential Financial, Inc.","American International Group, Inc. /Japan Life Insurance Bus/",Japan,2010.0,0.26605913311790697,0,__OTHER__,1.0,0.0,0,1,missing_arb
+"CB Richard Ellis Group, Inc.",ING Groep NV /REIM Businesses (3)/,Netherlands,2011.0,0.2986808243001171,0,Simpson Thacher & Bartlett LLP,1.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.2982387108885246,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"Cross Country Healthcare, Inc.","StoneCo H, Inc.",United States,2008.0,0.3022737093105824,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"ARRIS Group, Inc.","Digeo, Inc.",United States,2009.0,0.3144702168425976,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Switzerland,2023.0,0.334422423989358,0,Latham & Watkins LLP,1.0,0.0,1,1,missing_arb
+Apollo Advisors LP; Apax Partners (UK) Ltd.; Permira Partners LLP; Apollo Management LP; Madison Dearborn Partners LLC; Intelsat Holdings SA,Intelsat SA /Old/,Luxembourg,2004.0,0.2843942790874957,0,"Wachtell, Lipton, Rosen & Katz",1.0,1.0,0,0,missing_arb
+,,Israel,2025.0,0.3625784037049487,0,__OTHER__,1.0,0.0,0,0,missing_arb
+iRobot Corp.,Robopolis SAS,France,2017.0,0.4062020629347404,0,__OTHER__,1.0,0.0,0,0,missing_arb
+MarkWest Energy Partners LP,MarkWest Liberty Midstream & Resources LLC,United States,2011.0,0.2694766058126295,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2021.0,0.2630674118534631,0,__OTHER__,0.0,0.0,0,0,missing_arb
+Noble Corp. Plc,Frontier Drilling ASA,Norway,2010.0,0.46983940381807604,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2022.0,0.3932066929491209,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2022.0,0.315618601188885,0,__OTHER__,1.0,1.0,0,0,missing_arb
+"Syniverse Technologies, Inc.",Billing Services Group /Wireless Services Operations (2)/,Luxembourg,2007.0,0.2952334152431055,0,__MISSING__,1.0,1.0,0,0,missing_arb
+"Cavium Networks, Inc.",MontaVista Software LLC,United States,2009.0,0.26544417318280217,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Pollex, Inc.",e-Marine Co. Ltd.,South Korea,2017.0,0.3075246721979825,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Israel,2021.0,0.3062491377032212,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Israel,2021.0,0.3179307100834559,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Amicus Therapeutics, Inc.","Callidus Biopharma, Inc.",United States,2013.0,0.27273970449592017,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Spain,2022.0,0.3841516354569882,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Jazz Pharmaceuticals Plc,"EUSA Pharma, Inc.",Netherlands,2012.0,0.35381229516568546,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"TNS, Inc.","Cequint, Inc.",United States,2010.0,0.27137088351729616,0,Kirkland & Ellis LLP,0.0,0.0,1,0,missing_arb
+"Ultra Clean Holdings, Inc.",Ham-Let (Israel-Canada) Ltd.,Israel,2020.0,0.34749208630107037,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,Israel,2020.0,0.3672217111935579,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,United States,2026.0,0.2739463335372191,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Videsh Sanchar Nigam Ltd.,Teleglobe International Holdings Ltd.,Bermuda,2005.0,0.34292384478927357,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,India,2022.0,0.36234692884543823,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Hong Kong,2022.0,0.363652739085546,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2023.0,0.2920840189888502,0,__OTHER__,0.0,0.0,0,0,missing_arb
+The Mosaic Co.,Mosaic Fertilizantes P&K Ltda.,Brazil,2016.0,0.3627372331750411,0,Simpson Thacher & Bartlett LLP,1.0,0.0,0,0,missing_arb
+Acorn Acquisition Corp.,"Lumen Medical, Inc.",United States,2007.0,0.2632888195591812,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"Otelco, Inc.",Country Road Communications LLC,United States,2008.0,0.27400271433326223,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Eagle Hospitality Properties Trust, Inc.","Hilton Glendale Hotel (Glendale, CA)",United States,2005.0,0.3024258749691238,0,__MISSING__,0.0,0.0,0,0,missing_arb
+"Neenah Paper, Inc.","FiberMark, Inc. /German Business/",Germany,2006.0,0.34052831479974577,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Neenah Composites LLC,Vectorply Corp.,United States,2020.0,0.2549197760993663,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,British Virgin Islands,2023.0,0.4546906458046639,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Entretenimiento GM de Mexico SA de CV,Grupo Cinemex SA de CV,Mexico,2008.0,0.385255263729734,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,0,0,missing_arb
+,,United States,2022.0,0.29180806084754507,0,__MISSING__,0.0,0.0,1,0,missing_arb
+Wright Express Corp.,RD Card Holdings Australia Pty Ltd.,Australia,2010.0,0.298427469661869,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"VeriFone Holdings, Inc.",Lipman Electronic Engineering Ltd.,Israel,2006.0,0.2684204479143733,0,Sullivan & Cromwell LLP,1.0,1.0,0,0,missing_arb
+"Venoco, Inc.",TexCal Energy LLC,United States,2006.0,0.2902571436309428,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"GTT Communications, Inc.",Hibernia NGS Ltd.,Ireland,2016.0,0.35607626563908035,0,__OTHER__,1.0,0.0,0,0,missing_arb
+ALTANA AG,"Rockwood Holdings, Inc. /Clay-Based Additives Business/",Germany,2013.0,0.2850725904297632,0,__OTHER__,1.0,1.0,0,0,missing_arb
+ITC Holdings Corp.,Entergy Corp. /Electric Transmission Business/,United States,2011.0,0.2713856243909924,0,Simpson Thacher & Bartlett LLP,0.0,0.0,1,0,missing_arb
+Jinhao Motor Co.,Jinhao Power Holdings Ltd.,British Virgin Islands,2010.0,0.4184711039639116,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,Sweden,2021.0,0.31750082440774197,0,__OTHER__,1.0,0.0,1,1,missing_arb
+"Spansion, Inc. /Old/",Saifun Semiconductors Ltd.,Israel,2007.0,0.27375801291749396,0,__OTHER__,1.0,1.0,0,0,missing_arb
+Coleman Cable LLC,Copperfield LLC,United States,2007.0,0.27285743710786287,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"Actavis, Inc.",Warner Chilcott Plc,Ireland,2013.0,0.32397004280240554,0,Latham & Watkins LLP,1.0,1.0,0,0,missing_arb
+"RBC Bearings, Inc.",Dover Corp. /Sargent Aerospace & Defense Business/,United States,2015.0,0.2528198880002837,0,Kirkland & Ellis LLP,0.0,0.0,0,0,missing_arb
+"Alon USA Energy, Inc.",Paramount Petroleum Corp.,United States,2006.0,0.3025039091478063,0,__OTHER__,0.0,0.0,0,0,missing_arb
+Government of China; China Three Gorges Project Corp.; China State-Owned Assets Supervision & Admn Commission,Duke Energy International Brasil Ltda.,Brazil,2016.0,0.32423608386708214,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Silver Lake Management Co. LLC; Silver Lake Management Co. Sumeru LLC,"SMART Worldwide Holdings, Inc.",United States,2011.0,0.26633706550063696,0,Simpson Thacher & Bartlett LLP,0.0,1.0,1,0,missing_arb
+"Palo Alto Networks, Inc.",Cyvera Ltd.,Israel,2014.0,0.34693295993371204,0,Wilson Sonsini Goodrich & Rosati,1.0,0.0,0,0,missing_arb
+,,Hungary,2020.0,0.3200821089708966,0,__MISSING__,1.0,0.0,1,1,missing_arb
+"Platinum Energy Resources, Inc.","Tandem Energy Holdings, Inc.",United States,2006.0,0.288131278929232,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Navios Maritime Holdings, Inc.",Kleimar NV,Belgium,2007.0,0.33601388008699623,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Germany,2022.0,0.37728561306816494,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,0,0,missing_arb
+,,United States,2024.0,0.25951328543140995,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"Live Nation Entertainment, Inc.","Front Line Management Group, Inc.",United States,2011.0,0.251359747231274,0,__MISSING__,0.0,0.0,0,0,missing_arb
+DCP Midsteam Partners LP,Michigan Pipeline & Processing LLC,United States,2008.0,0.2746691051275787,0,__MISSING__,0.0,0.0,0,0,missing_arb
+DCP Midsteam Partners LP,DCP Midstream LLC (Old),United States,2017.0,0.27735161846142187,0,__MISSING__,0.0,0.0,1,0,missing_arb
+Calumet Specialty Products Partners LP,Murphy Oil Corp. /Oil Refinery Operations/,United States,2011.0,0.26684181851215255,0,Latham & Watkins LLP,0.0,0.0,0,0,missing_arb
+"Lawson Software, Inc.","Healthvision Solutions, Inc.",United States,2010.0,0.27638240003223363,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Validus Holdings Ltd.,IPC Holdings Ltd.,Bermuda,2009.0,0.30436696299875166,0,__OTHER__,1.0,1.0,0,0,missing_arb
+"Validus Specialty, Inc.","Western World Insurance Group, Inc.",France,2014.0,0.26494206265316106,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,0,1,missing_arb
+,,United States,2024.0,0.2885536803434768,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,Australia,2022.0,0.28138714590951774,0,__MISSING__,1.0,0.0,1,1,missing_arb
+"Alphatec Holdings, Inc.",Scient'x SA,France,2009.0,0.26520135965991515,0,__OTHER__,1.0,0.0,1,1,missing_arb
+Intrexon Corp.,Trans Ova Genetics LC,Papua New Guinea,2014.0,0.35837425341731555,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Mellanox Technologies Ltd.,Mellanox Technologies TLV Ltd.,Israel,2010.0,0.336636796075794,0,Latham & Watkins LLP,1.0,1.0,0,0,missing_arb
+Mellanox Technologies Ltd.,EZchip Semiconductor Ltd.,Israel,2015.0,0.31429301302229895,0,__MISSING__,1.0,1.0,0,0,missing_arb
+Essilor International SA,FGX International Holdings Ltd.,Hong Kong,2009.0,0.25111622459021116,0,__OTHER__,1.0,1.0,0,0,missing_arb
+"Hanesbrands, Inc.",Bras N Things Pty Ltd.,Australia,2018.0,0.4007875053838968,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,France,2014.0,0.44251852765052896,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Stone Point Capital LLC; Enstar Group Ltd.; Starstone Insurance Holdings Ltd. /Private Group/,Torus Insurance Holdings Ltd.,Bermuda,2013.0,0.2820466895309695,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Enstar Group Ltd.,Sussex Insurance Co.,United Kingdom,2014.0,0.26552743795104317,0,__MISSING__,0.0,0.0,1,0,missing_arb
+NTR Acquisition Co.,Kern Oil & Refining Co.,United States,2007.0,0.30315936263298776,0,__MISSING__,0.0,0.0,0,0,missing_arb
+Homeaway Pty Ltd.,Stayz Pty Ltd.,Australia,2013.0,0.4094935232240187,0,__MISSING__,1.0,0.0,0,0,missing_arb
+GateHouse Media LLC,"Gannett Co., Inc. /Four Daily Newspapers/",United States,2007.0,0.268514936229891,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,Japan,2022.0,0.32195704607739845,0,__OTHER__,1.0,0.0,1,1,missing_arb
+AerCap Holdings NV,Genesis Lease Ltd.,Ireland,2009.0,0.2537507572375232,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,United States,2026.0,0.26905007489475397,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"Monaker Group, Inc.",Hotplay Enterprise Ltd.,British Virgin Islands,2020.0,0.40928147115178765,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"CVR Energy, Inc.",Gary-Williams Energy Corp.,United States,2011.0,0.30868733731320236,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2021.0,0.27051939211499093,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,Sweden,2021.0,0.3764924156948447,0,__MISSING__,1.0,0.0,0,0,missing_arb
+TE Connectivity Ltd.,Creganna-Tactx Singapore Ltd.,Ireland,2016.0,0.2911690109174769,0,Davis Polk & Wardwell LLP,1.0,0.0,1,1,missing_arb
+"Medtronic, Inc.",Covidien Plc,Ireland,2014.0,0.2763512754813852,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,Germany,2025.0,0.30284491509848566,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,Germany,2025.0,0.28607223970297846,0,__MISSING__,1.0,0.0,1,1,missing_arb
+"ADESA, Inc.",Brasher's Auto Auctions,United States,2016.0,0.29304641339426296,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,United States,2021.0,0.27518788326514393,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Brookfield Infrastructure Partners LP,Prime Infrastructure Group,Australia,2010.0,0.26531755289507925,0,__MISSING__,1.0,1.0,0,0,missing_arb
+Hambrecht Asia Acquisition Corp.,Honesty Group Holdings Ltd.,Hong Kong,2010.0,0.3326125568027048,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2025.0,0.25020237887099334,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,Bulgaria,2025.0,0.28126950623582037,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"Federal-Mogul Corp.; Federal-Mogul Powertrain, Inc.; Federal-Mogul Holdings Corp.","Trw Automotive, Inc. /Engine Valve & Component Bus/",Germany,2014.0,0.3966545365087852,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Rovi Corp.,Sonic Solutions LLC,Austria,2010.0,0.32768215096604364,0,__OTHER__,1.0,1.0,0,0,missing_arb
+"GigOptix, Inc.","ChipX, Inc.",United States,2009.0,0.30216779142254013,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Australia,2022.0,0.5392579586692944,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2025.0,0.2828220141068701,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"Emdeon, Inc.","Chamberlin Edmonds & Associates, Inc.",United States,2010.0,0.2953168181495655,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2021.0,0.2829783070159684,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,Russia,2010.0,0.34489933656061916,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Australia,2025.0,0.27256609891680317,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,Denmark,2021.0,0.28482968417319476,0,Kirkland & Ellis LLP,1.0,1.0,0,0,missing_arb
+,,United States,2021.0,0.26926777338799035,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.26912696457989893,0,__MISSING__,0.0,0.0,0,0,missing_arb
+Altisource Portfolio Solutions SA,Equator LLC,United States,2013.0,0.27345253690161686,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"Host Hotels & Resorts, Inc. (Maryland)",Hyatt Hotels Corp /3 Hyatt Hotels/,United States,2018.0,0.2510266719685316,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,United States,2023.0,0.2781804895670211,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Digital Sky Technologies Ltd.,ICQ LLC,Israel,2010.0,0.3953677080688165,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Spain,2022.0,0.28212941019227833,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,Israel,2025.0,0.39576271890785963,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.26043709707626317,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,United States,2022.0,0.3097862781750021,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2023.0,0.2703089592880883,0,__MISSING__,0.0,0.0,1,0,missing_arb
+Chesapeake Midstream Partners LP,Appalachia Midstream Services LLC,United States,2011.0,0.2933320706424926,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Australia,2026.0,0.34459509895844465,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Groupon Trailblazer, Inc.","TicketMonster, Inc.",South Korea,2013.0,0.26864551606987913,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Hong Kong,2022.0,0.3311631648197275,0,Wilson Sonsini Goodrich & Rosati,1.0,0.0,0,0,missing_arb
+"Yamana Gold, Inc.",Extorre Gold Mines Ltd.,South Africa,2012.0,0.2922183344412492,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,Netherlands,2022.0,0.29210684001886084,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,United States,2022.0,0.2760830982943847,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,Canada,2022.0,0.28593418845916774,0,"Skadden, Arps, Slate, Meagher & Flom LLP",0.0,0.0,0,0,missing_arb
+,,Denmark,2023.0,0.29781953451579146,0,__OTHER__,1.0,0.0,1,1,missing_arb
+"Zayo Group Holdings, Inc.","Integra Telecom, Inc.",United States,2016.0,0.27287208588122075,0,"Gibson, Dunn & Crutcher LLP",0.0,0.0,1,0,missing_arb
+Tesoro Logistics LP,Tesoro Refining & Marketing Co. /Los Angeles Logistics Assets/,United States,2013.0,0.2873348920955265,0,__MISSING__,0.0,0.0,0,0,missing_arb
+SIRIS Capital Group LLC,Stratus Technologies Bermuda Holdings Ltd.,Bermuda,2014.0,0.2920359121787747,0,Simpson Thacher & Bartlett LLP,1.0,1.0,0,0,missing_arb
+Marathon Petroleum Corp.,BP Plc /Texas City Refinery Ops/,United States,2012.0,0.3372047655781323,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,Poland,2023.0,0.40525325967986475,0,__OTHER__,1.0,0.0,0,0,missing_arb
+American Midstream LLC,DCP Midstream LLC /Natural Gas Ops (2)/,United States,2014.0,0.29916061145127604,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,Jersey,2023.0,0.27780255447835944,0,"Gibson, Dunn & Crutcher LLP",1.0,0.0,1,1,missing_arb
+,,Ireland,2025.0,0.36977555061871054,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,0,0,missing_arb
+,,Ireland,2023.0,0.41547913245882895,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,0,0,missing_arb
+Rose Rock Midstream LP,SemCrude Pipeline LLC,United States,2014.0,0.2508090799744929,0,__MISSING__,0.0,0.0,1,0,missing_arb
+Michael Kors (Europe) BV,Michael Kors (HK) Ltd.,Hong Kong,2016.0,0.3877751311993384,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Italy,2025.0,0.3361022039142465,0,__MISSING__,1.0,0.0,1,1,missing_arb
+"Post Holdings, Inc.",Hearthside Food Solutions LLC /Golden Temple Business/,United States,2013.0,0.28366718775900757,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Israel,2020.0,0.4223092539252962,0,__OTHER__,1.0,0.0,0,0,missing_arb
+DXC Technology Co.,"Luxoft Holding, Inc.",Switzerland,2019.0,0.2625401271791036,0,Latham & Watkins LLP,1.0,1.0,0,0,missing_arb
+,,Australia,2022.0,0.3779162952249221,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Australia,2024.0,0.3261323779265805,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,United States,2022.0,0.25183317247627574,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Danfoss A/S,Eaton Corp. Plc /Hydraulics Business/,Ireland,2020.0,0.3373671454902749,0,__OTHER__,1.0,0.0,1,1,missing_arb
+MPLX LP,Marathon Petroleum Corp. /3 Subsidiaries/,United States,2017.0,0.31931977328829897,0,__MISSING__,0.0,1.0,0,0,missing_arb
+Seadrill Operating LP,Seadrill Polaris Ltd.,Bermuda,2015.0,0.45422270464328995,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Zoetis, Inc.",Pharmaq Holding AS,Norway,2015.0,0.2856675714107591,0,"Wachtell, Lipton, Rosen & Katz",1.0,0.0,1,1,missing_arb
+,,China,2024.0,0.40593518959141306,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Australia,2021.0,0.3280936227470827,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Ireland,2021.0,0.3501982950679849,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Israel,2021.0,0.2838099993964455,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,1,1,missing_arb
+,,Israel,2021.0,0.3649504126079817,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Puerto Rico,2024.0,0.5097440560372541,0,__OTHER__,1.0,0.0,1,0,missing_arb
+,,United States,2025.0,0.30645017024641863,0,__MISSING__,0.0,0.0,0,0,missing_arb
+Teva Pharmaceutical Industries Ltd.,Allergan Plc /Generic Drug Bus/,Ireland,2015.0,0.2871296200732404,0,Sullivan & Cromwell LLP,1.0,1.0,0,0,missing_arb
+,,Malta,2022.0,0.25113714005310833,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,Cayman Islands,2025.0,0.2796924717401475,0,Kirkland & Ellis LLP,1.0,1.0,0,0,missing_arb
+"Global Defense & National Security Systems, Inc.","STG Group, Inc. (Virginia)",United States,2015.0,0.2743040958151402,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Axiom Holdings, Inc.",CJC Holdings Ltd.,Hong Kong,2016.0,0.3721878526069037,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Cambridge Capital Acquisition Corp.,Ability Computer & Software Industries Ltd.,Israel,2015.0,0.33171870895692385,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,China,2023.0,0.37951742496736973,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Netherlands,2023.0,0.3455561135603178,0,__MISSING__,1.0,0.0,0,0,missing_arb
+UPL Corp. Ltd.,"Arysta LifeScience, Inc.",Ireland,2018.0,0.31885743716592085,0,__OTHER__,1.0,0.0,1,1,missing_arb
+"Juno Therapeutics, Inc.","X-BODY, Inc.",Germany,2015.0,0.5059633743437333,0,__OTHER__,1.0,0.0,1,0,missing_arb
+"Juno Therapeutics, Inc.","AbVitro, Inc.",United States,2016.0,0.2957299715932042,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Catalent, Inc.",MaSTherCell SA,Belgium,2020.0,0.3806647992127626,0,__OTHER__,1.0,0.0,1,0,missing_arb
+"Catalent, Inc.",Cook Pharmica LLC,United States,2017.0,0.31195247642216667,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2021.0,0.3327804410656623,0,__MISSING__,0.0,0.0,1,0,missing_arb
+Sabre Corp.,Abacus International Pte Ltd.,Singapore,2015.0,0.4087171736757232,0,__MISSING__,1.0,0.0,0,0,missing_arb
+GasLog Partners LP,GasLog Ltd. /3 Subsidiaries/,Bermuda,2015.0,0.44907345778119534,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Heritage Insurance Holdings, LLC",Zephyr Acquisition Co.,United States,2015.0,0.2646541628290811,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"DuPont Safety & Construction, Inc.",WTG Holdco Australia (Memcor) Pty Ltd.,Australia,2019.0,0.4214084035190593,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Singapore,2024.0,0.48533995708439637,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.27290117547806175,0,Wilson Sonsini Goodrich & Rosati,0.0,0.0,1,0,missing_arb
+Terrapin 3 Acquisition Corp.,Yatra Online Pvt Ltd.,India,2016.0,0.37216626555340054,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Bermuda,2023.0,0.3029790862693229,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2023.0,0.2850697735926426,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,United States,2023.0,0.2680643562554135,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,United States,2022.0,0.3056585356112632,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,United States,2023.0,0.2846844073114798,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.26989410825128657,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,Labuan,2022.0,0.2664164534465147,0,Wilson Sonsini Goodrich & Rosati,1.0,0.0,0,0,missing_arb
+Mylan NV,Meda AB,Sweden,2016.0,0.33949684251528656,0,__MISSING__,1.0,1.0,0,0,missing_arb
+,,United States,2021.0,0.31194059842679134,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Crypto-Services, Inc.",DaXingHuaShang Investment Group Ltd.,Seychelles,2016.0,0.3567561642596203,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Evolent Health, Inc.","Valence Health, Inc.",United States,2016.0,0.27171701816061616,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,British Virgin Islands,2025.0,0.292858928525149,0,__OTHER__,1.0,0.0,1,1,missing_arb
+Pacific Equity Partners Pty Ltd.,Horizon Global Corp. /Asia Pacifc Business/,Australia,2019.0,0.31409322463263634,0,__MISSING__,1.0,1.0,0,0,missing_arb
+,,United States,2025.0,0.2793203005482917,0,__MISSING__,0.0,0.0,0,0,missing_arb
+"The Gores Group LLC; Gores Holdings, Inc.",Hostess Brands LLC,United States,2016.0,0.2614167942986743,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,Israel,2025.0,0.42013760964320157,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Israel,2025.0,0.40638156915230483,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Israel,2025.0,0.39796815753207765,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Israel,2025.0,0.3783987271977083,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Israel,2026.0,0.3847723855026494,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2022.0,0.3931399716230431,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Addentax Group Corp.,Yingxi Industrial Chain Group Co. Ltd.,Seychelles,2016.0,0.545554067328057,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Australia,2022.0,0.34609612548597446,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,Netherlands,2025.0,0.3607828203678269,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Kimbell Royalty Partners LP,Haymaker Minerals & Royalties LLC,United States,2018.0,0.26828253501512006,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2022.0,0.26158687872461844,0,Kirkland & Ellis LLP,0.0,0.0,1,0,missing_arb
+,,United States,2023.0,0.26814163030885424,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Canada,2025.0,0.350213392449144,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,France,2021.0,0.327091406709679,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Israel,2023.0,0.2703233562340201,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,Israel,2025.0,0.28025189312215804,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,Israel,2020.0,0.30773906603901263,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,France,2021.0,0.3435617389242389,0,__OTHER__,1.0,1.0,0,0,missing_arb
+Campbell Soup Co.,"Pacific Foods of Oregon, Inc.",United States,2017.0,0.2979966326025011,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,Australia,2023.0,0.40406540321821866,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Australia,2021.0,0.3997508256354703,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Israel,2021.0,0.42565027713740206,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Israel,2021.0,0.3638090063493083,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2022.0,0.25159344074994516,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,United States,2022.0,0.25159344074994516,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,Switzerland,2021.0,0.32660770377440174,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Netherlands,2022.0,0.405701705874145,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Bermuda,2022.0,0.26134486221319725,0,Sullivan & Cromwell LLP,1.0,1.0,1,1,missing_arb
+,,Luxembourg,2022.0,0.26270473767929436,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,Netherlands,2025.0,0.2530851953685463,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,British Virgin Islands,2022.0,0.2513854204821034,0,__OTHER__,1.0,1.0,1,1,missing_arb
+"E. & J. Gallo Winery, Inc.","Constellation Brands, Inc. /Nobilo Wine Brand/",New Zealand,2020.0,0.42102167141930147,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,0,0,missing_arb
+Playa Hotels & Resorts NV,Sagicor Group Jamaica Ltd. /Jm Resorts & Other Assets/,Jamaica,2018.0,0.2877245083014918,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,Thailand,2022.0,0.4563731778796332,0,__MISSING__,1.0,0.0,1,0,missing_arb
+,,United States,2021.0,0.28991417291190247,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2022.0,0.2659539523176986,0,__MISSING__,0.0,0.0,1,0,missing_arb
+National Energy Services Reunited Corp.,NPS Energy DMCC,United Arab Emirates,2017.0,0.45090771510602246,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,United States,2023.0,0.2794551538400881,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Hong Kong,2025.0,0.3900468551838106,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Ribbon Communications, Inc.",ECI Telecom Group Ltd.,Israel,2019.0,0.2692840898231701,0,Latham & Watkins LLP,1.0,0.0,1,1,missing_arb
+SSLJ.com Ltd.,"Beijing Shengshitong Technology Co., Ltd.",China,2019.0,0.31836241790022096,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Costa Rica,2020.0,0.36226758646228,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2025.0,0.2886199271825597,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,United States,2025.0,0.44904842706792425,0,__MISSING__,0.0,0.0,0,0,missing_arb
+"GigCapital, Inc.",Kaleyra SpA,Italy,2019.0,0.25364565252625626,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,United States,2025.0,0.3890261087471726,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2021.0,0.25199900486829324,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,United States,2022.0,0.2544724107080548,0,__MISSING__,0.0,0.0,0,0,missing_arb
+Rumored Bidder,"Garrett Motion, Inc.",Switzerland,2020.0,0.29405758573106433,0,Davis Polk & Wardwell LLP,1.0,1.0,0,0,missing_arb
+EdtechX Holdings Acquisition Corp.,"Shenzhen Meten International Education Co., Ltd.",China,2019.0,0.29597792078799856,0,__OTHER__,1.0,0.0,1,1,missing_arb
+DD3 Acquisition Corp.,Betterware de Mexico SA de CV,Mexico,2019.0,0.3891366775529658,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.28944274831014133,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,Cayman Islands,2022.0,0.28840604318458923,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,United States,2021.0,0.27194646584288845,0,"Skadden, Arps, Slate, Meagher & Flom LLP",0.0,0.0,1,0,missing_arb
+,,Germany,2024.0,0.39104536935965667,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.29288216398080263,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,India,2022.0,0.344327377026563,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.25894778246960193,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,Israel,2021.0,0.40343447048773023,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,United States,2022.0,0.25234807034550927,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,Cayman Islands,2021.0,0.270487509644757,0,Latham & Watkins LLP,1.0,0.0,1,1,missing_arb
+,,United States,2023.0,0.2876750877814093,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,United States,2023.0,0.28793953110296044,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,United States,2024.0,0.2997156879075338,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,United States,2024.0,0.2997156879075338,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,Italy,2026.0,0.3868995372382113,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Italy,2025.0,0.3871928276632024,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2021.0,0.29456863833432756,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Germany,2021.0,0.26242070972752196,0,Kirkland & Ellis LLP,1.0,0.0,1,1,missing_arb
+,,Indonesia,2022.0,0.41388913478377953,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2024.0,0.5265772552391929,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Argentina,2022.0,0.26846400508334806,0,"Wachtell, Lipton, Rosen & Katz",1.0,0.0,1,1,missing_arb
+,,Singapore,2021.0,0.2928500299711078,0,Kirkland & Ellis LLP,1.0,0.0,1,1,missing_arb
+,,United States,2021.0,0.3001020174136453,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Belgium,2022.0,0.3891634576469531,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2022.0,0.35002371974960445,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,Switzerland,2021.0,0.28086726664780354,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Cayman Islands,2021.0,0.5607940447977071,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2022.0,0.29278588440338543,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Luxembourg,2022.0,0.2922920846775767,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Israel,2023.0,0.3925441145224936,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Brazil,2023.0,0.39530662328254185,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,India,2023.0,0.3953198391860276,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Australia,2023.0,0.2520529004297465,0,__MISSING__,1.0,1.0,1,0,missing_arb
+,,Australia,2023.0,0.26847938727042325,0,__OTHER__,1.0,1.0,1,0,missing_arb
+,,Cayman Islands,2021.0,0.29767516413743195,0,Latham & Watkins LLP,1.0,0.0,0,0,missing_arb
+,,China,2022.0,0.3104422735902331,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Israel,2024.0,0.301166902160206,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Israel,2024.0,0.28217818113572396,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Australia,2021.0,0.30873361974911423,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Cayman Islands,2021.0,0.28748816731379734,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,China,2022.0,0.294920352721571,0,Wilson Sonsini Goodrich & Rosati,1.0,0.0,0,0,missing_arb
+,,Spain,2026.0,0.2777127072573949,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,China,2023.0,0.30220316066386554,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,China,2023.0,0.3140380889805367,0,Kirkland & Ellis LLP,1.0,0.0,0,0,missing_arb
+,,Switzerland,2022.0,0.31092549622236265,0,Davis Polk & Wardwell LLP,1.0,0.0,1,1,missing_arb
+,,Spain,2021.0,0.3080122533890246,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Japan,2022.0,0.2524721892897657,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,British Virgin Islands,2022.0,0.3096188426871778,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Cayman Islands,2021.0,0.2677169687539936,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,1,1,missing_arb
+,,Cayman Islands,2021.0,0.2520779855053114,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Sweden,2021.0,0.2680521631765542,0,"Weil, Gotshal & Manges LLP",1.0,0.0,1,1,missing_arb
+,,British Virgin Islands,2022.0,0.30759284934982395,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2024.0,0.29288097870467944,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2023.0,0.2629821532823214,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,United States,2025.0,0.2535424284536142,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,British Virgin Islands,2023.0,0.3342467373871832,0,__MISSING__,1.0,0.0,1,0,missing_arb
+,,Australia,2024.0,0.30624855723729844,0,__MISSING__,1.0,1.0,0,0,missing_arb
+,,Germany,2024.0,0.2789959479640485,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Cayman Islands,2021.0,0.30456875981851805,0,Davis Polk & Wardwell LLP,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2022.0,0.2649765717045285,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Balfour Beatty Plc,"Centex Construction Group, Inc.",United States,2007.0,0.2673065841739026,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Brazil,2022.0,0.3105878370171044,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Cayman Islands,2022.0,0.270628227695435,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,United States,2024.0,0.2747766829580224,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Saudi Arabia,2022.0,0.2802348703854643,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Cayman Islands,2021.0,0.2927420756182026,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,United States,2021.0,0.29823037128623475,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,Ireland,2021.0,0.25740318763992137,0,__MISSING__,1.0,1.0,1,1,missing_arb
+,,South Korea,2023.0,0.281018016104277,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Cayman Islands,2023.0,0.3778107521509095,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Singapore,2022.0,0.31274170386018224,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Singapore,2022.0,0.26775447421263443,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,China,2024.0,0.3037015210601502,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Germany,2023.0,0.34057756869485867,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2022.0,0.27226062613560104,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Estonia,2024.0,0.33180682937739436,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Australia,2023.0,0.3052502426112181,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2022.0,0.3591533890607815,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2023.0,0.3506016829052171,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2024.0,0.3135634127618384,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,France,2022.0,0.28054927433358706,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,France,2022.0,0.26889435389620264,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Singapore,2024.0,0.28948698009437906,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Spain,2021.0,0.3089531310852432,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Taiwan,2023.0,0.25783557401441937,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,Germany,2022.0,0.26315228846073946,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Spain,2021.0,0.3718582346052203,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Hong Kong,2021.0,0.2677169687539936,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,1,1,missing_arb
+,,United States,2021.0,0.27905297225955134,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2023.0,0.2742477349623338,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Malaysia,2025.0,0.317655135481534,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2023.0,0.3326478267057399,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2024.0,0.2990429095368733,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,Cayman Islands,2022.0,0.2893771549728968,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,United States,2022.0,0.27855170534894425,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,Cayman Islands,2023.0,0.3675143257145475,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2024.0,0.30934089005738263,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Bermuda,2025.0,0.28736486338456674,0,Latham & Watkins LLP,1.0,0.0,1,1,missing_arb
+,,United States,2025.0,0.2835532802988556,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,Cayman Islands,2022.0,0.3122664255942781,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Israel,2021.0,0.383257023547951,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Israel,2024.0,0.26095072836245425,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,Israel,2025.0,0.2690199439756712,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,United States,2022.0,0.289270008710913,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,United States,2025.0,0.26491955268188333,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,United States,2023.0,0.2546214673929837,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,China,2022.0,0.30170890579979265,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,China,2021.0,0.2553744251141266,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,China,2022.0,0.2618901310491442,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,China,2022.0,0.2946425633917712,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,China,2021.0,0.3011089118198842,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,China,2024.0,0.33326937241640864,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2024.0,0.3776524357638385,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2025.0,0.5429807509786025,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Australia,2025.0,0.39937129925850523,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2024.0,0.2736053919577578,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,China,2024.0,0.298542987411049,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,China,2024.0,0.33156677188585554,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,British Virgin Islands,2022.0,0.3804042169527051,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Bailiwick of Jersey,2024.0,0.39708589223839336,0,__MISSING__,1.0,1.0,1,0,missing_arb
+,,China,2024.0,0.5220977862873237,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Australia,2025.0,0.3967695240928565,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Colorado Interstate Gas Co. LLC,Wyoming Interstate Co. Ltd.,United States,2005.0,0.2574583190917108,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,Sweden,2025.0,0.29013702720214607,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Cayman Islands,2025.0,0.36238641871238136,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Guernsey,2023.0,0.3649431884699219,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2024.0,0.3091706185722464,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,Cayman Islands,2026.0,0.31368233299736364,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2025.0,0.27848242563612474,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2026.0,0.30575762373143234,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Switzerland,2025.0,0.3491193168605611,0,__OTHER__,1.0,0.0,0,0,missing_arb
+AHC Intermediate Co.,ALSCO Metals Corp.,United States,2005.0,0.2900355928507727,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2025.0,0.28321205234278723,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,Luxembourg,2026.0,0.3592503902429259,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Cayman Islands,2025.0,0.31944379030910586,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Australia,2026.0,0.29873474211523016,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2024.0,0.2892141605239501,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,Cayman Islands,2026.0,0.3377958418781484,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Poland,2026.0,0.3477193051555669,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,United States,2026.0,0.3585785778041993,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Australia,2007.0,0.26133329120336457,0,__MISSING__,1.0,1.0,0,0,missing_arb
+Unilever Plc,Colgate-Palmolive Co. /Colombian Laundry Detergent Business/,Colombia,2011.0,0.44339010218563396,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Colgate-Palmolive Co.,Unilever Plc /Sanex Deodorant Ops/,Colombia,2011.0,0.44339010218563396,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Broadcom Corp.,"Advanced Micro Devices, Inc. /Digital TV Business/",United States,2008.0,0.2967708484720563,0,__OTHER__,0.0,0.0,0,0,missing_arb
+Curtiss-Wright Corp.,"Dy 4 Systems, Inc.",Canada,2003.0,0.31960365092474224,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,Israel,2021.0,0.4108099360120299,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Israel,2023.0,0.3898084158485219,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Symbol Technologies, Inc.","Matrics, Inc.",United States,2004.0,0.2746781582566061,0,__MISSING__,0.0,0.0,1,0,missing_arb
+Standex International Corp.; Mold-Tech Singapore Pte Ltd.,Standex Electronics Japan Corp.,Japan,2017.0,0.4046890304872388,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"CACI International, Inc.",Defense & Intelligence Group,United States,2004.0,0.29961751548290855,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Eaton Corp.,Cooper Industries,Ireland,2012.0,0.35565569895763727,0,__OTHER__,1.0,1.0,0,0,missing_arb
+"Geokinetics, Inc.",Petroleum Geo-Services ASA /Onshore Business Unit/,Norway,2009.0,0.39990907996055114,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Germany,2017.0,0.41794768215428235,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Range Resources Corp.,Great Lakes Energy Partners LLC,United States,2004.0,0.3131277253301639,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Range Resources Corp.,Stroud Energy Ltd.,United States,2006.0,0.27701219125428567,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Tellabs, Inc.",Future Networks,United States,2001.0,0.27047200137133925,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"Tellabs, Inc.",WiChorus LLC,United States,2009.0,0.29270715777405903,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Israel,2021.0,0.3297111183125888,0,__OTHER__,1.0,1.0,0,0,missing_arb
+Emulex Corp.,"Sierra Logic, Inc.",United States,2006.0,0.29305658911495375,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Fleming Cos., Inc.","Core-Mark International, Inc.",United States,2002.0,0.328684360757849,0,Latham & Watkins LLP,0.0,0.0,0,0,missing_arb
+Arthur J. Gallagher & Co.,Wesfarmers Ltd. /Insurance Broking & Premium Funding Ops/,Australia,2014.0,0.3814447618951179,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Australia,2013.0,0.3512223602892434,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Glatfelter Gernsbach GmbH,Georgia-Pacific Steinfurt GmbH,Germany,2018.0,0.2537821495552714,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,France,2023.0,0.4267188948299867,0,__MISSING__,1.0,0.0,0,0,missing_arb
+HollyFrontier Corp.,"Petro-Canada Lubricants, Inc.",Canada,2016.0,0.3258884994421365,0,__OTHER__,0.0,0.0,0,0,missing_arb
+Prudential Plc,AIA Group Ltd.,Hong Kong,2010.0,0.36330971951763386,0,__MISSING__,1.0,0.0,0,0,missing_arb
+AIP LLC,Optimas OE Solutions LLC,United States,2015.0,0.2783622913013285,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Jacobs Engineering Group, Inc.",Aker Solutions ASA /Process & Construction Ops/,Norway,2010.0,0.39312302071560284,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2008.0,0.27989037823216684,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"Power Corp. of Canada; Great-West Lifeco, Inc.",Putnam LLC,Sweden,2007.0,0.32379572852845445,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Germany,2022.0,0.430367758097277,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,United States,2020.0,0.2620254165358329,0,__OTHER__,0.0,0.0,0,0,missing_arb
+MYLAN LABORATORIES INC,Bioniche Pharma Group Ltd.,Ireland,2010.0,0.27562854960991784,0,__MISSING__,1.0,0.0,1,1,missing_arb
+"Applied Materials, Inc.",Kokusai Electric Corp.,Japan,2019.0,0.3377877302194822,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Actuant Corp.,Mastervolt International Holding BV,Netherlands,2010.0,0.40906063784212093,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Nash-Finch Co.,"Roundy's, Inc. /Wholesale Food Distribution Division/",United States,2005.0,0.3360988854146432,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Siemens AG; Siemens Medical Solutions USA, Inc.",Diagnostic Products Corp.,United States,2006.0,0.2542733708069005,0,__OTHER__,0.0,1.0,0,0,missing_arb
+,,United States,2020.0,0.3047757775927997,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Moon S.P.V. (Subsidiary) Ltd.,Retalix Ltd.,Japan,2012.0,0.2905366379880172,0,__OTHER__,1.0,1.0,0,0,missing_arb
+"CooperSurgical, Inc.",Teva Pharmaceutical Industries Ltd. /PARAGARD Bus/,Israel,2017.0,0.28739428391180033,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,United States,2022.0,0.28700038696191965,0,__MISSING__,0.0,0.0,1,0,missing_arb
+ACCO Brands Australia Pty Ltd.,"Australia Stationery Industries, Inc.",Australia,2016.0,0.4849157484871106,0,__OTHER__,1.0,0.0,0,0,missing_arb
+ACCO Europe Ltd.,Esselte Sverige AB,Sweden,2016.0,0.38235946977413054,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2023.0,0.27683224261806505,0,__OTHER__,0.0,0.0,1,0,missing_arb
+MSC Software Corp.,"Advanced Enterprise Solutions, Inc.",United States,2001.0,0.30820290675711,0,__OTHER__,0.0,0.0,0,0,missing_arb
+Valero Energy Corp.,"Murphy Oil USA, Inc. /Meraux Refinery Bus/",United States,2011.0,0.2764986581371251,0,__MISSING__,0.0,0.0,0,0,missing_arb
+"Activision Blizzard, Inc.",King Digital Entertainment Plc,Ireland,2015.0,0.3356095771679924,0,__OTHER__,1.0,1.0,0,0,missing_arb
+"SVB Securities, Inc.",Alliant Partners LLC,United States,2001.0,0.2624811077423783,0,"Gibson, Dunn & Crutcher LLP",0.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.29259023348109264,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2021.0,0.2594106534612875,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Noble Energy, Inc.","United States Exploration, Inc.",United States,2006.0,0.2901103483573134,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Hanger Orthopedic Group, Inc.",Accelerated Care Plus Corp.,United States,2010.0,0.25638154338422114,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Avis Budget Group, Inc.",Maggiore Group SpA,Italy,2015.0,0.31129917155995845,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Nabi Biopharmaceuticals,Biota Holdings Ltd.,Australia,2012.0,0.3498176262519054,0,__OTHER__,1.0,1.0,0,0,missing_arb
+"Enzon Pharmaceuticals, Inc.",Elan Corp. Plc /Abelcet North American Operations/,United States,2002.0,0.2557231954526051,0,__MISSING__,0.0,0.0,1,0,missing_arb
+3i Group Plc,"Alpharma, Inc. /Active Pharmaceutical Ingredients/",Norway,2008.0,0.3336521586158806,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Alkermes, Inc.",Elan Corp. Plc /Elan Drug Technologies Ops/,Ireland,2011.0,0.38794184748792643,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.28214972708496494,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Littlejohn & Co. LLC,"Magnetek, Inc. /Lighting Products Business/",Italy,2001.0,0.4313504858359981,0,__OTHER__,1.0,1.0,0,0,missing_arb
+USG Corp.,Boral Ltd. /Gypsum Div/,Australia,2013.0,0.3711092154626852,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Energroup Holdings Corp.,Precious Sheen Investments Ltd.,British Virgin Islands,2007.0,0.395621409684218,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"PMC-Sierra, Inc.","Passave, Inc.",Israel,2006.0,0.26524130048168976,0,"Weil, Gotshal & Manges LLP",1.0,0.0,1,1,missing_arb
+"Sybase, Inc.","Mobile 365, Inc.",United States,2006.0,0.267564161551759,0,__OTHER__,0.0,0.0,0,0,missing_arb
+The Middleby Corp.,Viking Range LLC,Australia,2012.0,0.2954638446840896,0,"Skadden, Arps, Slate, Meagher & Flom LLP",1.0,0.0,1,1,missing_arb
+IVAX Corp.,"Phoenix Scientific, Inc.",United States,2005.0,0.28061870448667586,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2022.0,0.2558037729395579,0,__MISSING__,0.0,0.0,1,0,missing_arb
+Oshkosh Truck Corp.,Geesink Norba Group BV,Netherlands,2001.0,0.35994589887197337,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Greater Bay Bancorp,"Alburger, Basso, de Grosz Insurance Services, Inc.",United States,2001.0,0.26841878375182726,0,__MISSING__,0.0,0.0,0,0,missing_arb
+USI Insurance Services LLC,Associated Benefits & Risk Consulting LLC,United States,2020.0,0.29996400412097124,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Itron, Inc.",Actaris Metering Systems (Luxembourg),Luxembourg,2007.0,0.32257706776296674,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Israel,2025.0,0.2691151407857419,0,__MISSING__,1.0,0.0,1,1,missing_arb
+"Itron, Inc.",Schlumberger Ltd. /Electricity Metering Business/,United States,2004.0,0.30347527892728815,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"CryoLife, Inc.",JOTEC GmbH,Germany,2017.0,0.2823316414631913,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,Israel,2019.0,0.28652462782767146,0,__MISSING__,1.0,0.0,1,1,missing_arb
+"Fortune Brands, Inc.",Therma-Tru Corp.,United States,2003.0,0.2757236039479988,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.328651628548721,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"Sigma Designs, Inc.",CopperGate Communication Ltd.,Israel,2009.0,0.3555300432809036,0,__OTHER__,1.0,0.0,0,0,missing_arb
+CKX UK Holdings Ltd.,19 Entertainment Ltd.,United Kingdom,2005.0,0.3171219030484949,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,United States,2006.0,0.2541085999863517,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"Level 3 Communications, Inc.",Global Crossing Ltd.,Bermuda,2011.0,0.3015211011984873,0,__OTHER__,1.0,1.0,0,0,missing_arb
+Watts Industries Deutschland GmbH,Danfoss A/S /Water Controls Business/,Denmark,2011.0,0.4132025958364969,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"QUALCOMM, Inc.",NXP Semiconductors NV,Netherlands,2016.0,0.26164757941899847,0,__OTHER__,1.0,1.0,1,1,missing_arb
+VIP Terminals Finance BV,VTTI BV,Netherlands,2018.0,0.45257343965790464,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Astronics Corp.,"Telefonix, Inc.",United States,2017.0,0.2662404041352743,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"General Communication, Inc.",The Alaska Wireless Network LLC,United States,2014.0,0.3131965707540888,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Entertainment Distribution Co. LLC,"Universal Music Group, Inc. /CD & DVD Operation/",United States,2005.0,0.30166115430341245,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,Switzerland,2024.0,0.3843398437248735,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"JRT Acquisition, Inc.","Home Products International, Inc.",United States,2004.0,0.2814529740221592,0,__OTHER__,0.0,1.0,1,0,missing_arb
+Air Methods Corp.,Tri-State Care Flight LLC,United States,2015.0,0.2738984126105355,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Teradata Corp.,"Aprimo, Inc.",United States,2010.0,0.30290227542182374,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Perrigo Co.,Agis Industries (1983) Ltd.,Israel,2004.0,0.2810039680261931,0,__OTHER__,1.0,1.0,0,0,missing_arb
+Perrigo Co.,Elan Corp. Plc,Ireland,2013.0,0.3197596603977706,0,__MISSING__,1.0,1.0,0,0,missing_arb
+"II-VI, Inc.",Oclaro Switzerland GmbH,Switzerland,2013.0,0.42088707148269927,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,United States,2023.0,0.3002447120413587,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"The BISYS Group, Inc.",Hemisphere Management Ltd.,Bermuda,2002.0,0.27953442131380907,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,British Virgin Islands,2024.0,0.3668834880893507,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Regal-Beloit Corp.,General Electric Consumer & Industrial /HVAC Operations/,United States,2004.0,0.30512575005232584,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Regal-Beloit Corp.,A.O. Smith Electrical Products Co.,United States,2010.0,0.3029177485687336,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"CMOC Co., Ltd.",Freeport-McMoRan DRC Holdings Ltd.,Congo (Democratic Republic of the),2016.0,0.31094722654513074,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"Genesee & Wyoming, Inc.",Providence & Worcester Railroad Co.,United States,2016.0,0.258617356888641,0,Simpson Thacher & Bartlett LLP,0.0,1.0,1,0,missing_arb
+IDEX Corp.,Akron Brass Co.,United States,2016.0,0.28967252694187134,0,"Skadden, Arps, Slate, Meagher & Flom LLP",0.0,0.0,1,0,missing_arb
+IDEX Corp.,Banjo Corp.,United States,2006.0,0.26911722125712395,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"The Genlyte Group, Inc.","JJI Lighting Group, Inc.",United States,2006.0,0.253246463260583,0,__OTHER__,0.0,0.0,0,0,missing_arb
+"Pride International, Inc.",Pride Portland,Brazil,2006.0,0.284762148030359,0,__MISSING__,1.0,0.0,0,0,missing_arb
+The Caisse de dÃ©pÃ´t et placement du QuÃ©bec; Brookfield Business Partners LP; Johnson Controls International Plc /Power Soln Bus//Pvt Grp/,Johnson Controls International Plc /Power Solutions Bus/,Ireland,2018.0,0.3201800602688412,0,Davis Polk & Wardwell LLP,1.0,0.0,1,1,missing_arb
+LEAF Financial Corp.,Pacific Capital Bank NA /Leasing Division/,United States,2007.0,0.3197322721011606,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.27907372324417234,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Callaway Golf Co.,JACK WOLFSKIN AusrÃ¼stung fÃ¼r Draussen GmbH & Co. KGaA,Germany,2018.0,0.4146651642690194,0,Latham & Watkins LLP,1.0,0.0,0,0,missing_arb
+,,United States,2024.0,0.25089977907300554,0,__MISSING__,0.0,0.0,0,0,missing_arb
+"Beckman Coulter, Inc.",Agencourt Bioscience Corp.,United States,2005.0,0.2657882574563312,0,__MISSING__,0.0,0.0,0,0,missing_arb
+Tokyo Electron Ltd.,"FSI International, Inc.",China,2012.0,0.2905093798477897,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,Germany,2020.0,0.2879070671676574,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,Australia,2006.0,0.4653639079315028,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2023.0,0.2754296556605489,0,__MISSING__,0.0,0.0,0,0,missing_arb
+,,Switzerland,2021.0,0.3070508980945303,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Tredegar Film Products Corp.,Terphane Ltda.,Brazil,2011.0,0.36983914639414084,0,__OTHER__,1.0,0.0,1,1,missing_arb
+"Allergan, Inc.",Groupe CornÃ©al Laboratoires SAS,France,2006.0,0.36499875953179384,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"Mohawk Industries, Inc.",Unilin Systems NV,Belgium,2005.0,0.41273803060905734,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Yara International ASA,Apache Fertilisers Pty Ltd.,Australia,2015.0,0.31013992948898256,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,United States,2017.0,0.2886472946874152,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2025.0,0.30222789983718534,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Parametric Technology Corp.,CoCreate Software GmbH & Co. KG,Germany,2007.0,0.37083728128603866,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Iconix Brand Group, Inc.",Umbro Plc,United Kingdom,2012.0,0.3543003669409602,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Cabot Oil & Gas Corp.,Cody Co.,United States,2001.0,0.2722076111457255,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Tyler Technologies, Inc.","MicroPact, Inc.",Israel,2019.0,0.2656939702437533,0,__MISSING__,1.0,0.0,1,1,missing_arb
+"Tyler Technologies, Inc.",New World Systems Corp.,Germany,2015.0,0.2853615464540677,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,United States,2023.0,0.31181596755434826,0,Davis Polk & Wardwell LLP,0.0,0.0,1,0,missing_arb
+AECOM Technology Corp.,"Earth Tech, Inc.",United States,2008.0,0.2654100461527563,0,Latham & Watkins LLP,0.0,0.0,0,0,missing_arb
+e2v technologies Plc,Atmel Grenoble SA,France,2006.0,0.32570310979199185,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Cephalon, Inc.",Laboratoire L Lafon,France,2001.0,0.3862039105885786,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Abbott Laboratories,Ibis Biosciences LLC,United States,2009.0,0.2841144865368333,0,Kirkland & Ellis LLP,0.0,0.0,1,0,missing_arb
+,,Netherlands,2024.0,0.33743072003680763,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,Germany,2021.0,0.42463612426792174,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"Par Pharmaceutical Cos., Inc.","Kali Laboratories, Inc.",United States,2004.0,0.2901192880575727,0,__OTHER__,0.0,0.0,0,0,missing_arb
+Hicks Muse & Co. Partners LP,Centennial Puerto Rico Cable TV Corp.,Puerto Rico,2004.0,0.2770127975193183,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Clayton Williams Energy, Inc. (Delaware)","Southwest Royalties, Inc.",United States,2004.0,0.31128811969936804,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,United States,2023.0,0.30968137515745836,0,__OTHER__,0.0,0.0,1,0,missing_arb
+AGCO Corp.,Cimbria A/S,Denmark,2016.0,0.3897968081468308,0,__MISSING__,1.0,0.0,0,0,missing_arb
+FAYAT SA,BOMAG GmbH,Germany,2004.0,0.40525054902670776,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Fossil, Inc.",Skagen Designs Ltd.,United States,2012.0,0.29605273947061517,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Watson Pharmaceuticals, Inc.",Uteron Pharma SA,Belgium,2013.0,0.3787029466264378,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Cott Corp. (Canada),"S. & D. Coffee, Inc.",United States,2016.0,0.32973071502546,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Incyte Corp.,Incyte Biosciences Luxembourg SARL,Luxembourg,2016.0,0.37879372213644685,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Austria,2024.0,0.40643854555291503,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Apax Partners Worldwide LLP; Apax Partners (UK) Ltd.,Tommy Hilfiger Corp.,Hong Kong,2005.0,0.3061398389462097,0,__MISSING__,1.0,1.0,0,0,missing_arb
+,,Cayman Islands,2022.0,0.3908900406893179,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2026.0,0.26384997618901307,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,United States,2025.0,0.27663848016300147,0,__MISSING__,0.0,0.0,1,0,missing_arb
+Credence Systems Corp.,"Integrated Measurement Systems, Inc.",United States,2001.0,0.2522216537817899,0,__OTHER__,0.0,1.0,0,0,missing_arb
+,,China,2020.0,0.32926500978176737,0,__OTHER__,1.0,0.0,1,1,missing_arb
+,,China,2021.0,0.2868005180235605,0,__OTHER__,1.0,0.0,1,1,missing_arb
+IPC Holdings Ltd.,Max Capital Group Ltd.,Bermuda,2009.0,0.3161354406291561,0,Sullivan & Cromwell LLP,1.0,1.0,0,0,missing_arb
+3D Systems Corp.,Contex Holding A/S /Subsidiaries (2)/,Denmark,2011.0,0.37283240568503356,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Israel,2021.0,0.28258288148265076,0,__MISSING__,1.0,0.0,1,1,missing_arb
+,,South Korea,2024.0,0.41297547255394323,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"Laureate Education, Inc.",Walden University LLC,United States,2004.0,0.2720385495568562,0,__MISSING__,0.0,0.0,1,0,missing_arb
+Global University Systems CRFDABP BV,"Laureate Education, Inc. /3 Subsidiaries/",India,2019.0,0.32420276395494907,0,__MISSING__,1.0,1.0,0,0,missing_arb
+,,Australia,2021.0,0.37331842157592876,0,__MISSING__,1.0,0.0,0,0,missing_arb
+The J. M. Smucker Co.,"Eagle Family Foods Holdings, Inc.",United States,2007.0,0.2704201059294223,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"Stratasys, Inc.",Objet Ltd.,Israel,2012.0,0.3089444335071324,0,__OTHER__,1.0,0.0,1,1,missing_arb
+"Gardner Denver, Inc.",nash_elmo Holdings LLC,United States,2004.0,0.25062344225877914,0,__MISSING__,0.0,0.0,0,0,missing_arb
+"Darling International, Inc.",Griffin Industries LLC,United States,2010.0,0.2701535419795373,0,"Weil, Gotshal & Manges LLP",0.0,0.0,0,0,missing_arb
+"Olympic Steel, Inc.",Chicago Tube & Iron Co.,United States,2011.0,0.3301875015730501,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"Brightpoint, Inc.",Brightpoint Denmark A/S,Denmark,2007.0,0.3092531241627602,0,__OTHER__,1.0,0.0,0,0,missing_arb
+"International Textile Group, Inc.",BST Safety Textiles GmbH,Germany,2007.0,0.43414510483198987,0,__OTHER__,1.0,0.0,0,0,missing_arb
+CRX Acquisition Ltd.; FB Transportation Capital LLC,The Cronos Group SA,Luxembourg,2007.0,0.25924980898388417,0,__OTHER__,1.0,1.0,0,0,missing_arb
+"Zijin Mining Group Co., Ltd.",Nevsun Resources Ltd.,Australia,2018.0,0.2914676606096619,0,__OTHER__,1.0,1.0,0,0,missing_arb
+"Trico Marine Services, Inc.",Active Subsea ASA,Norway,2007.0,0.34819817146834997,0,__MISSING__,1.0,1.0,0,0,missing_arb
+,,Italy,2025.0,0.38841652377179553,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Styles Media Group LLC,"Spanish Broadcasting System, Inc. /2 CA Radio Stations/",United States,2004.0,0.2954221240145754,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,Sweden,2008.0,0.4264798038080386,0,__OTHER__,1.0,0.0,0,0,missing_arb
+Suiza Foods Corp.,Suiza Dairy Group LLC,United States,2001.0,0.27821698538533113,0,__OTHER__,0.0,0.0,1,0,missing_arb
+"RSA Security, Inc.","Securant Technologies, Inc.",United States,2001.0,0.27612019131816257,0,__OTHER__,0.0,0.0,1,0,missing_arb
+National Instruments Corp.,OptimalPlus Ltd.,Israel,2020.0,0.2879300492688212,0,__MISSING__,1.0,0.0,1,1,missing_arb
+QBE Insurance Group Ltd.,"The PMI Group, Inc. /Asia Pacific Mortgage Insurance Bus (2)/",Australia,2008.0,0.35555775698445574,0,__MISSING__,1.0,0.0,0,0,missing_arb
+Ciena Corp.,"World Wide Packets, Inc.",United States,2008.0,0.28096081934591255,0,__MISSING__,0.0,0.0,1,0,missing_arb
+Shire Plc,Jerini AG,Germany,2008.0,0.3502312378954619,0,__OTHER__,1.0,1.0,0,0,missing_arb
+"Organogenesis, Inc.",Shire Plc /Dermagraft Business/,Ireland,2014.0,0.3688787567750187,0,__OTHER__,1.0,0.0,0,0,missing_arb
+ARD Holdings SA,Ball Corp. /Manufacturing Plants (22)/,Germany,2016.0,0.27754368616657576,0,__OTHER__,1.0,1.0,0,0,missing_arb
+,,Netherlands,2021.0,0.2992070511789422,0,__MISSING__,1.0,0.0,1,1,missing_arb
+Pacific Equity Partners Pty Ltd.; A&R Whitcoulls Group Holdings Pty Ltd.,"Borders Group, Inc. /AU NZ & SG Bus (3)/",Australia,2008.0,0.3832129950151561,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Coinstar, Inc.","American Coin Merchandising, Inc.",United States,2004.0,0.26215961965648665,0,__OTHER__,0.0,0.0,1,0,missing_arb
+Stewart Information Services Corp.,Et Investments LLC /57 Office Operations/,United States,2020.0,0.30188594784203504,0,__MISSING__,0.0,0.0,1,0,missing_arb
+"ResMed, Inc.",Brightree LLC,United States,2016.0,0.2747533115556033,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,United States,2022.0,0.2763730306450973,0,__OTHER__,0.0,0.0,1,0,missing_arb
+,,Ireland,2023.0,0.38692882279772023,0,__MISSING__,1.0,0.0,0,0,missing_arb
+,,United States,2021.0,0.26236573430144167,0,__MISSING__,0.0,0.0,1,0,missing_arb
+,,Jamaica,2023.0,0.3398090614592008,0,__MISSING__,1.0,0.0,0,0,missing_arb
+"Elizabeth Arden, Inc.",Sovereign Sales LLC,United States,2006.0,0.288926408037624,0,__MISSING__,0.0,0.0,0,0,missing_arb
+"Leucadia National Corp.; Chartwell Investments, Inc.",Idaho Timber Corp.,United States,2005.0,0.27497861260324236,0,"Weil, Gotshal & Manges LLP",0.0,0.0,1,0,missing_arb
+Renewable Energy Investments Guatemala Ltd.,"Teco Energy, Inc. /Subsidiaries (2)/",Guatemala,2012.0,0.39347808828229325,0,__MISSING__,1.0,1.0,0,0,missing_arb
+,,Brazil,2026.0,0.3886512674761001,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,Bermuda,2022.0,0.29064717636368703,0,__MISSING__,1.0,0.0,0,0,missing_arb
+The Timken Co.,Groeneveld Group BV,Netherlands,2017.0,0.41380817881167065,0,__OTHER__,1.0,0.0,0,0,missing_arb
+,,United States,2024.0,0.2549984008488531,0,__OTHER__,0.0,0.0,0,0,missing_arb
+,,United States,2025.0,0.26810491873750536,0,__MISSING__,0.0,0.0,0,0,missing_arb
+"Trinity Industries, Inc.",Thrall Car Manufacturing Co.,United States,2001.0,0.25265715855019466,0,__OTHER__,0.0,0.0,1,0,missing_arb

@@ -1,0 +1,7 @@
+Table 2: Arbitration Incidence by Target Type and Deal Size
+==============================================================================
+  Private Target            7,927 / 13.1%
+  Public Target              6,013 / 2.5%
+  < $100M Deal              2,254 / 11.2%
+  $100M-$1B Deal             6,722 / 9.2%
+  > $1B Deal                 3,154 / 3.5%

@@ -1,0 +1,4 @@
+definition,n,pct_of_total,arb_count,arb_rate
+"A: Target=US, DE Law, DE Forum (excl. or non-excl.)",6424,46.0%,126,1.96%
+"B: Target=US, DE Law, DE Forum EXCLUSIVE only",6316,45.2%,115,1.82%
+"C: Both target AND acquirer = US, DE Law, DE Forum (acq. coverage ~6k)",2445,17.5%,94,3.84%

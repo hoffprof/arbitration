@@ -1,0 +1,8 @@
+Table 4: Difference in Arbitration Rates by Legal/Forum Choice
+========================================================================================
+  DE Law (versus not DE Law)       4.4% (DE Law) versus 14.6% (not DE Law)
+  DE Forum (versus not DE Forum)   2.2% (DE Forum) versus 10.0% (not DE Forum)
+  NY Law (versus not NY Law)       13.7% (NY Law) versus 7.7% (not NY Law)
+  NY Forum (versus not NY Forum)   10.4% (NY Forum) versus 4.5% (not NY Forum)
+  CA Law (versus not CA Law)       17.9% (CA Law) versus 8.4% (not CA Law)
+  CA Forum (versus not CA Forum)   13.2% (CA Forum) versus 5.2% (not CA Forum)

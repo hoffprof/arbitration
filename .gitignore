@@ -1,0 +1,20 @@
+# generated outputs at repo root (scripts write into their own directory);
+# patterns are root-anchored so tests/goldens/ is NOT ignored
+/*.png
+/*.pdf
+/*.txt
+/*.csv
+# ...but the counsel canonicalization map is hand-curated DATA, not output
+!/counsel_canonical_map.csv
+# ...and requirements.txt is configuration, not output
+!/requirements.txt
+# ...and the master dataset is distributed with the repo
+!/merged_output_with_AI_metadata.csv
+# replicate.py output folder
+/results/
+# local virtualenv
+.venv/
+# OS noise
+.DS_Store
+# Python bytecode
+__pycache__/
